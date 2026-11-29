@@ -1,68 +1,5 @@
 [
   {
-    "eventName": "EPS Criterium",
-    "eventDate": "2026-11-29T00:00:00Z",
-    "clubName": "Central Coast CC",
-    "state": "NSW",
-    "eventUrl": "https://entryboss.cc/races/31676",
-    "source": "EntryBoss",
-    "category": ""
-  },
-  {
-    "eventName": "The 2026 GD Champs",
-    "eventDate": "2026-11-29T00:00:00Z",
-    "clubName": "Highlands Trails",
-    "state": "NSW",
-    "eventUrl": "https://entryboss.cc/races/32742",
-    "source": "EntryBoss",
-    "category": ""
-  },
-  {
-    "eventName": "Cav Crits Nov 29th",
-    "eventDate": "2026-11-29T00:00:00Z",
-    "clubName": "Byron Bay Cycle Club",
-    "state": "NSW",
-    "eventUrl": "https://entryboss.cc/races/32911",
-    "source": "EntryBoss",
-    "category": ""
-  },
-  {
-    "eventName": "NHCC HEZ Road Race",
-    "eventDate": "2026-11-29T00:00:00Z",
-    "clubName": "Newcastle Hunter CC",
-    "state": "NSW",
-    "eventUrl": "https://www.buncheur.com/newcastle-hunter-cc-nhcc-hez-road-race-19-3",
-    "source": "Buncheur",
-    "category": "Road Race"
-  },
-  {
-    "eventName": "Nowra Velo Club Championships Criteriums (Club Members Only)",
-    "eventDate": "2026-11-29T00:00:00Z",
-    "clubName": "Nowra Velo",
-    "state": "NSW",
-    "eventUrl": "https://www.buncheur.com/nowra-velo-nowra-velo-club-championships-criteriums-club-members-only-6",
-    "source": "Buncheur",
-    "category": "Criterium"
-  },
-  {
-    "eventName": "PMCC/EIRE - Series Race 3 Thrumster Crit 29 November",
-    "eventDate": "2026-11-29T00:00:00Z",
-    "clubName": "Port Macquarie CC",
-    "state": "NSW",
-    "eventUrl": "https://www.buncheur.com/port-macquarie-cc-pmcc-summer-twilight-crit-race-season--7-2-1-1-1-1-1-1-1-2",
-    "source": "Buncheur",
-    "category": "Criterium"
-  },
-  {
-    "eventName": "SXCC Sunday Crits",
-    "eventDate": "2026-11-29T00:00:00Z",
-    "clubName": "Southern Cross CC",
-    "state": "NSW",
-    "eventUrl": "https://www.buncheur.com/southern-cross-cc-sxcc-sunday-crits-31-11",
-    "source": "Buncheur",
-    "category": "Criterium"
-  },
-  {
     "eventName": "Easts - Tuesday Night Heffron Season 42 - Week 5",
     "eventDate": "2026-12-01T00:00:00Z",
     "clubName": "Eastern Suburbs CC",
@@ -198,6 +135,15 @@
     "category": ""
   },
   {
+    "eventName": "Closing soon",
+    "eventDate": "2026-12-06T00:00:00Z",
+    "clubName": "Central Coast CC",
+    "state": "NSW",
+    "eventUrl": "https://entryboss.cc/races/31834",
+    "source": "EntryBoss",
+    "category": ""
+  },
+  {
     "eventName": "Xmas Twilight Carnival",
     "eventDate": "2026-12-06T00:00:00Z",
     "clubName": "Byron Bay Cycle Club",
@@ -221,15 +167,6 @@
     "clubName": "Manly Warringah CC",
     "state": "NSW",
     "eventUrl": "https://www.buncheur.com/manly-warringah-cc-mwcc-the-wall-mens-1",
-    "source": "Buncheur",
-    "category": "Road Race"
-  },
-  {
-    "eventName": "NHCC HEZ Road Race",
-    "eventDate": "2026-12-06T00:00:00Z",
-    "clubName": "Newcastle Hunter CC",
-    "state": "NSW",
-    "eventUrl": "https://www.buncheur.com/newcastle-hunter-cc-nhcc-hez-road-race-19-4",
     "source": "Buncheur",
     "category": "Road Race"
   },
