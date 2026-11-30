@@ -1,14 +1,5 @@
 [
   {
-    "eventName": "Pickering Brook #2",
-    "eventDate": "2026-11-29T00:00:00Z",
-    "clubName": "Midland Cycling Club",
-    "state": "WA",
-    "eventUrl": "https://entryboss.cc/races/32883",
-    "source": "EntryBoss",
-    "category": ""
-  },
-  {
     "eventName": "Summer Gravity Series 2026 Round # 5",
     "eventDate": "2026-12-03T00:00:00Z",
     "clubName": "Albany Mountain Bike Club",
@@ -68,6 +59,15 @@
     "clubName": "West Coast Masters Cycling Council",
     "state": "WA",
     "eventUrl": "https://entryboss.cc/races/33014",
+    "source": "EntryBoss",
+    "category": ""
+  },
+  {
+    "eventName": "SWCC Summer Crits 2026/27 Round 2",
+    "eventDate": "2026-12-13T00:00:00Z",
+    "clubName": "South West Cycle Club",
+    "state": "WA",
+    "eventUrl": "https://entryboss.cc/races/33191",
     "source": "EntryBoss",
     "category": ""
   },
@@ -158,6 +158,15 @@
     "clubName": "Roues Chaudes Cycling Club",
     "state": "WA",
     "eventUrl": "https://entryboss.cc/races/33134",
+    "source": "EntryBoss",
+    "category": ""
+  },
+  {
+    "eventName": "2027 AusCycling BMX State Series - WA RD 1 Wanneroo",
+    "eventDate": "2027-02-06T00:00:00Z",
+    "clubName": "AusCycling (WA)",
+    "state": "WA",
+    "eventUrl": "https://entryboss.cc/races/33207",
     "source": "EntryBoss",
     "category": ""
   },
