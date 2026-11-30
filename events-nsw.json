@@ -9,6 +9,15 @@
     "category": "Handicap"
   },
   {
+    "eventName": "MVCC Summer Crits - Race 8",
+    "eventDate": "2026-12-02T00:00:00Z",
+    "clubName": "Manning Valley CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/manning-valley-cc-mvcc-summer-crits-race-8",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "LACC/PLCC Armory Crit Racing                                                      ",
     "eventDate": "2026-12-03T00:00:00Z",
     "clubName": "Lidcombe Auburn CC",
@@ -135,15 +144,6 @@
     "category": ""
   },
   {
-    "eventName": "Closing soon",
-    "eventDate": "2026-12-06T00:00:00Z",
-    "clubName": "Central Coast CC",
-    "state": "NSW",
-    "eventUrl": "https://entryboss.cc/races/31834",
-    "source": "EntryBoss",
-    "category": ""
-  },
-  {
     "eventName": "Xmas Twilight Carnival",
     "eventDate": "2026-12-06T00:00:00Z",
     "clubName": "Byron Bay Cycle Club",
@@ -176,6 +176,15 @@
     "clubName": "Port Macquarie CC",
     "state": "NSW",
     "eventUrl": "https://www.buncheur.com/port-macquarie-cc-pmcc-summer-twilight-crit-race-season--7-2-1-1-1-1-1-1-1-2-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "SXCC Sunday Crits",
+    "eventDate": "2026-12-06T00:00:00Z",
+    "clubName": "Southern Cross CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/southern-cross-cc-sxcc-sunday-crits-27-8",
     "source": "Buncheur",
     "category": "Criterium"
   },
@@ -347,6 +356,15 @@
     "clubName": "Western Sydney MTB Club",
     "state": "NSW",
     "eventUrl": "https://entryboss.cc/races/33068",
+    "source": "EntryBoss",
+    "category": ""
+  },
+  {
+    "eventName": "Cav Crits Dec 13th",
+    "eventDate": "2026-12-13T00:00:00Z",
+    "clubName": "Byron Bay Cycle Club",
+    "state": "NSW",
+    "eventUrl": "https://entryboss.cc/races/33178",
     "source": "EntryBoss",
     "category": ""
   },
@@ -653,6 +671,24 @@
     "clubName": "Western Sydney MTB Club",
     "state": "NSW",
     "eventUrl": "https://entryboss.cc/races/33103",
+    "source": "EntryBoss",
+    "category": ""
+  },
+  {
+    "eventName": "2027 AusCycling BMX State Series - ACT/NSW RD 2 Maitland",
+    "eventDate": "2027-06-12T00:00:00Z",
+    "clubName": "AusCycling (New South Wales)",
+    "state": "NSW",
+    "eventUrl": "https://entryboss.cc/races/33185",
+    "source": "EntryBoss",
+    "category": ""
+  },
+  {
+    "eventName": "2027 AusCycling BMX State Series - ACT/NSW RD 3 Maitland",
+    "eventDate": "2027-06-13T00:00:00Z",
+    "clubName": "AusCycling (New South Wales)",
+    "state": "NSW",
+    "eventUrl": "https://entryboss.cc/races/33189",
     "source": "EntryBoss",
     "category": ""
   }
