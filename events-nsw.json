@@ -1,23 +1,5 @@
 [
   {
-    "eventName": "Illawarra Cycle Club - Thursday Night Criterium - Race 10",
-    "eventDate": "2026-12-10T00:00:00Z",
-    "clubName": "Illawarra CC",
-    "state": "NSW",
-    "eventUrl": "https://www.buncheur.com/illawarra-cc-illawarra-cycle-club-summer-criterium-series-11-1-1-2-1-1-1-2-2-2-2-3-1-3-1-1-1-1-1-1-1-1-1-2-1-1-1-1-1-1-1-1-1-2-1-1-2-1-1-1",
-    "source": "Buncheur",
-    "category": "Criterium"
-  },
-  {
-    "eventName": "LACC/PLCC Armory Crit Racing                                                       ",
-    "eventDate": "2026-12-10T00:00:00Z",
-    "clubName": "Lidcombe Auburn CC",
-    "state": "NSW",
-    "eventUrl": "https://www.buncheur.com/lidcombe-auburn-cc-laccplcc-armory-crit-racing--5-2-1-2-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-3-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1",
-    "source": "Buncheur",
-    "category": "Criterium"
-  },
-  {
     "eventName": "Maitland BMX Club Racing - Non Scoring",
     "eventDate": "2026-12-11T00:00:00Z",
     "clubName": "Maitland BMX Club",
@@ -212,6 +194,15 @@
     "clubName": "Manning Valley CC",
     "state": "NSW",
     "eventUrl": "https://www.buncheur.com/manning-valley-cc-mvcc-summer-crits-race-10",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Illawarra Cycle Club - Thursday Night Criterium - Race 11",
+    "eventDate": "2026-12-17T00:00:00Z",
+    "clubName": "Illawarra CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/illawarra-cc-illawarra-cycle-club-summer-criterium-series-11-1-1-2-1-1-1-2-2-2-2-3-1-3-1-1-1-1-1-1-1-1-1-2-1-1-1-1-1-1-1-1-1-2-1-1-2-1-1-1-1",
     "source": "Buncheur",
     "category": "Criterium"
   },
@@ -428,6 +419,15 @@
     "clubName": "Central Coast CC",
     "state": "NSW",
     "eventUrl": "https://entryboss.cc/races/31789",
+    "source": "EntryBoss",
+    "category": ""
+  },
+  {
+    "eventName": "2026 Bathurst Track Carnival Ft. NSW 2026 Junior Country \u0026 Metro Track Championships",
+    "eventDate": "2027-03-13T00:00:00Z",
+    "clubName": "AusCycling (New South Wales)",
+    "state": "NSW",
+    "eventUrl": "https://entryboss.cc/races/31854",
     "source": "EntryBoss",
     "category": ""
   },
