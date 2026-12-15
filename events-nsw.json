@@ -9,15 +9,6 @@
     "category": "Handicap"
   },
   {
-    "eventName": "PMCC/EIRE Series Race 5 Burrawan Crit 15 December",
-    "eventDate": "2026-12-15T00:00:00Z",
-    "clubName": "Port Macquarie CC",
-    "state": "NSW",
-    "eventUrl": "https://www.buncheur.com/port-macquarie-cc-pmcc-summer-twilight-crit-race-season--7-2-1-1-2-1",
-    "source": "Buncheur",
-    "category": "Criterium"
-  },
-  {
     "eventName": "Twilight Racing - SERIES ENTRY - Term 4 2022",
     "eventDate": "2026-12-16T00:00:00Z",
     "clubName": "Tamworth Mountain Bikers",
@@ -117,6 +108,15 @@
     "category": ""
   },
   {
+    "eventName": " ICC Wednesday Night 100 Lapper  - 16th December 2026 ",
+    "eventDate": "2026-12-16T00:00:00Z",
+    "clubName": "Illawarra CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/illawarra-cc-icc-wednesday-night-100-lapper-12-1-1-3-1-1-3-4-1-3-1-4-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-3-2-1-1-1-1-1-2-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1",
+    "source": "Buncheur",
+    "category": "Training Session"
+  },
+  {
     "eventName": "MVCC Summer Crits - Race 10",
     "eventDate": "2026-12-16T00:00:00Z",
     "clubName": "Manning Valley CC",
@@ -153,6 +153,15 @@
     "category": "Criterium"
   },
   {
+    "eventName": "SSCC Friday Night Crits - Special Christmas Round",
+    "eventDate": "2026-12-18T00:00:00Z",
+    "clubName": "Sutherland Shire CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/sutherland-shire-cc-sscc-friday-night-crits-special-christmas-round",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "Pringles Road Race",
     "eventDate": "2026-12-19T00:00:00Z",
     "clubName": "Grafton Cycle Club",
@@ -178,6 +187,15 @@
     "eventUrl": "https://entryboss.cc/races/31778",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "PMCC/EIRE Series Race 5 Thrumster Crit",
+    "eventDate": "2026-12-20T00:00:00Z",
+    "clubName": "Port Macquarie CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/port-macquarie-cc-pmcc-summer-twilight-crit-race-season--7-2-1-1-2-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "MVCC Summer Crits - Race 11",
@@ -405,6 +423,15 @@
     "category": ""
   },
   {
+    "eventName": "Snowy Riverina 3x3 Cross Country MTB Series - SERIES ENTRY - ALL 3 ROUNDS",
+    "eventDate": "2027-03-14T00:00:00Z",
+    "clubName": "MTB Wagga",
+    "state": "NSW",
+    "eventUrl": "https://entryboss.cc/races/29136",
+    "source": "EntryBoss",
+    "category": ""
+  },
+  {
     "eventName": "CCCC Criterium Race",
     "eventDate": "2027-03-14T00:00:00Z",
     "clubName": "Central Coast CC",
@@ -419,6 +446,24 @@
     "clubName": "North West Mountain Bikers",
     "state": "NSW",
     "eventUrl": "https://entryboss.cc/races/33153",
+    "source": "EntryBoss",
+    "category": ""
+  },
+  {
+    "eventName": "Riverina Highlands 4 X 3 Cross Country MTB Series - SERIES ENTRY - ALL 4 Rounds",
+    "eventDate": "2027-03-14T00:00:00Z",
+    "clubName": "MTB Wagga",
+    "state": "NSW",
+    "eventUrl": "https://entryboss.cc/races/33317",
+    "source": "EntryBoss",
+    "category": ""
+  },
+  {
+    "eventName": "Riverina Highlands 4 X 3 Cross Country MTB Series - Round 1 - Beechworth - Individual Entry",
+    "eventDate": "2027-03-14T00:00:00Z",
+    "clubName": "MTB Wagga",
+    "state": "NSW",
+    "eventUrl": "https://entryboss.cc/races/33318",
     "source": "EntryBoss",
     "category": ""
   },
@@ -464,6 +509,24 @@
     "clubName": "AusCycling (New South Wales)",
     "state": "NSW",
     "eventUrl": "https://entryboss.cc/races/33211",
+    "source": "EntryBoss",
+    "category": ""
+  },
+  {
+    "eventName": "2027 22nd Goulburn Workers Junior Tour - Northwave NSW/ACT Junior Series Rd 1",
+    "eventDate": "2027-05-02T00:00:00Z",
+    "clubName": "AusCycling (New South Wales)",
+    "state": "NSW",
+    "eventUrl": "https://entryboss.cc/races/33324",
+    "source": "EntryBoss",
+    "category": ""
+  },
+  {
+    "eventName": "2027 Hotel Canobolas Tour of Orange - NSW/ACT Road Series Rd 2",
+    "eventDate": "2027-05-15T00:00:00Z",
+    "clubName": "AusCycling (New South Wales)",
+    "state": "NSW",
+    "eventUrl": "https://entryboss.cc/races/33325",
     "source": "EntryBoss",
     "category": ""
   },
