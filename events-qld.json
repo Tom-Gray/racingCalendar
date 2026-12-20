@@ -1,23 +1,5 @@
 [
   {
-    "eventName": "Balmoral CC Saturday Track Session (Dec 19)",
-    "eventDate": "2026-12-19T00:00:00Z",
-    "clubName": "Balmoral Cycling Club",
-    "state": "QLD",
-    "eventUrl": "https://entryboss.cc/races/33087",
-    "source": "EntryBoss",
-    "category": ""
-  },
-  {
-    "eventName": "Muzz 2.0 - U Reverse (Dec 19)",
-    "eventDate": "2026-12-19T00:00:00Z",
-    "clubName": "Balmoral Cycling Club",
-    "state": "QLD",
-    "eventUrl": "https://entryboss.cc/races/33277",
-    "source": "EntryBoss",
-    "category": ""
-  },
-  {
     "eventName": "Balmoral CC Wednesday Track 1pm-3pm (Dec 23)",
     "eventDate": "2026-12-23T00:00:00Z",
     "clubName": "Balmoral Cycling Club",
@@ -25,6 +7,15 @@
     "eventUrl": "https://entryboss.cc/races/33180",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Balmoral CC Wednesday Track - Christmas Week",
+    "eventDate": "2026-12-23T00:00:00Z",
+    "clubName": "Balmoral Cycling Club",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/balmoral-cc-wednesday-track-christmas-week-2026-12-23-1",
+    "source": "Buncheur",
+    "category": "Training Session"
   },
   {
     "eventName": "Muzz 2.0 - OG Clockwise (Dec 26)",
@@ -36,6 +27,15 @@
     "category": ""
   },
   {
+    "eventName": "Balmoral CC Muzz 2.0 Criterium - Boxing Day",
+    "eventDate": "2026-12-26T00:00:00Z",
+    "clubName": "Balmoral Cycling Club",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/balmoral-cc-muzz-2-0-criterium-boxing-day-2026-12-26-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "Girraween NYE Criterium",
     "eventDate": "2026-12-31T00:00:00Z",
     "clubName": "Sunshine Coast Cycling Club",
@@ -43,6 +43,15 @@
     "eventUrl": "https://entryboss.cc/races/32582",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Girraween New Year's Eve Criterium",
+    "eventDate": "2026-12-31T00:00:00Z",
+    "clubName": "Sunshine Coast Cycling Club",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/girraween-new-years-eve-criterium-2026-12-31-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "January 10th - Wild West Summer XCO Series 2026/2027 - Round 4 HVAP",
@@ -54,6 +63,15 @@
     "category": ""
   },
   {
+    "eventName": "Wild West Summer XCO Series 2026/27 - Round 4 Hidden Vale",
+    "eventDate": "2027-01-10T00:00:00Z",
+    "clubName": "Ipswich Offroad Cyclists",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/wild-west-summer-xco-series-2026-27-round-4-hidden-vale-2027-01-10-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
+  },
+  {
     "eventName": "26/27 Wednesday Twilight Criterium 3 (Rescheduled) - Wed 13th Jan 2027",
     "eventDate": "2027-01-13T00:00:00Z",
     "clubName": "Hamilton Wheelers Cycling Club",
@@ -61,6 +79,15 @@
     "eventUrl": "https://entryboss.cc/races/33410",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Hamilton Wheelers Wednesday Twilight Criterium 3",
+    "eventDate": "2027-01-13T00:00:00Z",
+    "clubName": "Hamilton Wheelers Cycling Club",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/hamilton-wheelers-wednesday-twilight-criterium-3-2027-01-13-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "Ipswich Friday Night Crit (TBC)",
@@ -81,6 +108,15 @@
     "category": ""
   },
   {
+    "eventName": "Hamilton Wheelers Wednesday Twilight Criterium 4",
+    "eventDate": "2027-01-20T00:00:00Z",
+    "clubName": "Hamilton Wheelers Cycling Club",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/hamilton-wheelers-wednesday-twilight-criterium-4-2027-01-20-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "January 24th - Wild West Summer XCO Series 2026/2027 - Round 5 Walloon",
     "eventDate": "2027-01-24T00:00:00Z",
     "clubName": "Ipswich Offroad Cyclists",
@@ -88,6 +124,24 @@
     "eventUrl": "https://entryboss.cc/races/32372",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Wild West Summer XCO Series 2026/27 - Round 5 Walloon",
+    "eventDate": "2027-01-24T00:00:00Z",
+    "clubName": "Ipswich Offroad Cyclists",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/wild-west-summer-xco-series-2026-27-round-5-walloon-2027-01-24-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
+  },
+  {
+    "eventName": "Rotary Jimboomba Australia Day Ride 2027",
+    "eventDate": "2027-01-26T00:00:00Z",
+    "clubName": "Rotary Club of Jimboomba",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/rotary-jimboomba-australia-day-ride-2027-01-26-1",
+    "source": "Buncheur",
+    "category": "Charity Ride"
   },
   {
     "eventName": "26/27 Wednesday Twilight Criterium 5 - Wed 27th January 2027",
@@ -99,6 +153,24 @@
     "category": ""
   },
   {
+    "eventName": "Hamilton Wheelers Wednesday Twilight Criterium 5",
+    "eventDate": "2027-01-27T00:00:00Z",
+    "clubName": "Hamilton Wheelers Cycling Club",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/hamilton-wheelers-wednesday-twilight-criterium-5-2027-01-27-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "2027 Queensland Track Championships - U19, Elite and Para-Cycling",
+    "eventDate": "2027-01-29T00:00:00Z",
+    "clubName": "AusCycling (Queensland)",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/2027-queensland-track-championships-u19-elite-and-para-cycling-2027-01-29-1",
+    "source": "Buncheur",
+    "category": "Track Carnival"
+  },
+  {
     "eventName": "AMV Series - Round 4 - Juniors",
     "eventDate": "2027-01-30T00:00:00Z",
     "clubName": "AusCycling (Queensland)",
@@ -106,6 +178,33 @@
     "eventUrl": "https://entryboss.cc/races/33279",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "HWCC Nundah Criterium - Sat 30th Jan 2027",
+    "eventDate": "2027-01-30T00:00:00Z",
+    "clubName": "Hamilton Wheelers Cycling Club",
+    "state": "QLD",
+    "eventUrl": "https://entryboss.cc/races/33429",
+    "source": "EntryBoss",
+    "category": ""
+  },
+  {
+    "eventName": "Anna Meares Velodrome Track Series - Round 4 - Juniors",
+    "eventDate": "2027-01-30T00:00:00Z",
+    "clubName": "AusCycling (Queensland)",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/anna-meares-velodrome-track-series-round-4-juniors-2027-01-30-1",
+    "source": "Buncheur",
+    "category": "Track Carnival"
+  },
+  {
+    "eventName": "Hamilton Wheelers Nundah Criterium",
+    "eventDate": "2027-01-30T00:00:00Z",
+    "clubName": "Hamilton Wheelers Cycling Club",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/hamilton-wheelers-nundah-criterium-2027-01-30-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "Lifecycle CC - Nundah Criterium by Brisbane Bicycle Service",
@@ -153,6 +252,24 @@
     "category": ""
   },
   {
+    "eventName": "Lifecycle CC Nundah Criterium",
+    "eventDate": "2027-01-31T00:00:00Z",
+    "clubName": "Lifecycle Cycling Club",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/lifecycle-cc-nundah-criterium-2027-01-31-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Renegade Gravity Enduro 2027 - Round 1 - Mount Marlay",
+    "eventDate": "2027-01-31T00:00:00Z",
+    "clubName": "On The Edge Events",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/renegade-gravity-enduro-2027-round-1-mount-marlay-2027-01-31-1",
+    "source": "Buncheur",
+    "category": "Enduro MTB"
+  },
+  {
     "eventName": "26/27 Wednesday Twilight Criterium 6 - Wed 3rd February 2027",
     "eventDate": "2027-02-03T00:00:00Z",
     "clubName": "Hamilton Wheelers Cycling Club",
@@ -160,6 +277,24 @@
     "eventUrl": "https://entryboss.cc/races/33253",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Hamilton Wheelers Wednesday Twilight Criterium 6",
+    "eventDate": "2027-02-03T00:00:00Z",
+    "clubName": "Hamilton Wheelers Cycling Club",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/hamilton-wheelers-wednesday-twilight-criterium-6-2027-02-03-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "2027 AusCycling BMX Freestyle National Championships",
+    "eventDate": "2027-02-13T00:00:00Z",
+    "clubName": "AusCycling",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-bmx-freestyle-national-championships-2027-02-13-1",
+    "source": "Buncheur",
+    "category": "BMX"
   },
   {
     "eventName": "Lifecycle CC - Nundah Criterium by Brisbane Bicycle Service",
@@ -171,6 +306,33 @@
     "category": ""
   },
   {
+    "eventName": "Lifecycle CC Nundah Criterium",
+    "eventDate": "2027-02-14T00:00:00Z",
+    "clubName": "Lifecycle Cycling Club",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/lifecycle-cc-nundah-criterium-2027-02-14-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "2027 AusCycling DH National Series - Round 2, QLD",
+    "eventDate": "2027-02-26T00:00:00Z",
+    "clubName": "AusCycling",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-dh-national-series-round-2-qld-2027-02-26-1",
+    "source": "Buncheur",
+    "category": "Downhill MTB"
+  },
+  {
+    "eventName": "Ipswich Scenic 100 2027",
+    "eventDate": "2027-03-07T00:00:00Z",
+    "clubName": "Bicycle Queensland",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/ipswich-scenic-100-2027-03-07-1",
+    "source": "Buncheur",
+    "category": "Charity Ride"
+  },
+  {
     "eventName": "Lifecycle CC - Nundah Criterium by Brisbane Bicycle Service",
     "eventDate": "2027-03-14T00:00:00Z",
     "clubName": "Lifecycle Cycling Club",
@@ -178,6 +340,15 @@
     "eventUrl": "https://entryboss.cc/races/33137",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Lifecycle CC Nundah Criterium",
+    "eventDate": "2027-03-14T00:00:00Z",
+    "clubName": "Lifecycle Cycling Club",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/lifecycle-cc-nundah-criterium-2027-03-14-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "2026/2027 Anna Meares Velodrome Track Series - Round 5",
@@ -189,6 +360,24 @@
     "category": ""
   },
   {
+    "eventName": "Q Tour 2027",
+    "eventDate": "2027-03-19T00:00:00Z",
+    "clubName": "Hertz ProVelo Super League",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/q-tour-2027-03-19-1",
+    "source": "Buncheur",
+    "category": "Road Race"
+  },
+  {
+    "eventName": "Tour de Brisbane 2027",
+    "eventDate": "2027-04-04T00:00:00Z",
+    "clubName": "Tour de Brisbane",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/tour-de-brisbane-2027-04-04-1",
+    "source": "Buncheur",
+    "category": "Fondo"
+  },
+  {
     "eventName": "Lifecycle CC - Nundah Criterium by Brisbane Bicycle Service",
     "eventDate": "2027-04-11T00:00:00Z",
     "clubName": "Lifecycle Cycling Club",
@@ -196,6 +385,24 @@
     "eventUrl": "https://entryboss.cc/races/33138",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Lifecycle CC Nundah Criterium",
+    "eventDate": "2027-04-11T00:00:00Z",
+    "clubName": "Lifecycle Cycling Club",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/lifecycle-cc-nundah-criterium-2027-04-11-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Kooralbyn MTB Endurance 2027 - 4 Hour",
+    "eventDate": "2027-05-02T00:00:00Z",
+    "clubName": "On The Edge Events",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/kooralbyn-mtb-endurance-2027-4-hour-2027-05-02-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
   },
   {
     "eventName": "Lifecycle CC - Nundah Criterium by Brisbane Bicycle Service",
@@ -207,6 +414,51 @@
     "category": ""
   },
   {
+    "eventName": "Lifecycle CC Nundah Criterium",
+    "eventDate": "2027-05-23T00:00:00Z",
+    "clubName": "Lifecycle Cycling Club",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/lifecycle-cc-nundah-criterium-2027-05-23-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Kooralbyn MTB Endurance 2027 - 24 Hour",
+    "eventDate": "2027-06-05T00:00:00Z",
+    "clubName": "On The Edge Events",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/kooralbyn-mtb-endurance-2027-24-hour-2027-06-05-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
+  },
+  {
+    "eventName": "Cairns to Karumba Bike Ride 2027",
+    "eventDate": "2027-06-26T00:00:00Z",
+    "clubName": "C2K Bike Ride",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/cairns-to-karumba-bike-ride-2027-06-26-1",
+    "source": "Buncheur",
+    "category": "Bunch Ride"
+  },
+  {
+    "eventName": "Noosa Enduro 2027",
+    "eventDate": "2027-06-26T00:00:00Z",
+    "clubName": "Noosa Enduro",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/noosa-enduro-2027-06-26-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
+  },
+  {
+    "eventName": "Paluma Push 2027",
+    "eventDate": "2027-07-10T00:00:00Z",
+    "clubName": "Paluma Push",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/paluma-push-2027-07-10-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
+  },
+  {
     "eventName": "Lifecycle CC - Nundah Criterium by Brisbane Bicycle Service",
     "eventDate": "2027-07-11T00:00:00Z",
     "clubName": "Lifecycle Cycling Club",
@@ -214,6 +466,15 @@
     "eventUrl": "https://entryboss.cc/races/33140",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Lifecycle CC Nundah Criterium",
+    "eventDate": "2027-07-11T00:00:00Z",
+    "clubName": "Lifecycle Cycling Club",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/lifecycle-cc-nundah-criterium-2027-07-11-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "Lifecycle CC - Nundah Criterium by Brisbane Bicycle Service",
@@ -225,6 +486,15 @@
     "category": ""
   },
   {
+    "eventName": "Lifecycle CC Nundah Criterium",
+    "eventDate": "2027-08-22T00:00:00Z",
+    "clubName": "Lifecycle Cycling Club",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/lifecycle-cc-nundah-criterium-2027-08-22-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "Lifecycle CC - Nundah Criterium by Brisbane Bicycle Service",
     "eventDate": "2027-09-26T00:00:00Z",
     "clubName": "Lifecycle Cycling Club",
@@ -232,6 +502,15 @@
     "eventUrl": "https://entryboss.cc/races/33142",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Lifecycle CC Nundah Criterium",
+    "eventDate": "2027-09-26T00:00:00Z",
+    "clubName": "Lifecycle Cycling Club",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/lifecycle-cc-nundah-criterium-2027-09-26-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "Lifecycle CC - Nundah Criterium by Brisbane Bicycle Service",
@@ -243,6 +522,15 @@
     "category": ""
   },
   {
+    "eventName": "Lifecycle CC Nundah Criterium",
+    "eventDate": "2027-10-24T00:00:00Z",
+    "clubName": "Lifecycle Cycling Club",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/lifecycle-cc-nundah-criterium-2027-10-24-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "Lifecycle CC - Nundah Criterium by Brisbane Bicycle Service",
     "eventDate": "2027-12-05T00:00:00Z",
     "clubName": "Lifecycle Cycling Club",
@@ -250,5 +538,14 @@
     "eventUrl": "https://entryboss.cc/races/33145",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Lifecycle CC Nundah Criterium",
+    "eventDate": "2027-12-05T00:00:00Z",
+    "clubName": "Lifecycle Cycling Club",
+    "state": "QLD",
+    "eventUrl": "https://www.buncheur.com/lifecycle-cc-nundah-criterium-2027-12-05-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   }
 ]

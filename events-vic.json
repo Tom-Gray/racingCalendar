@@ -1,41 +1,5 @@
 [
   {
-    "eventName": "Quest Ivanhoe 129th Austral Wheelrace",
-    "eventDate": "2026-12-19T00:00:00Z",
-    "clubName": "AusCycling (Victoria)",
-    "state": "VIC",
-    "eventUrl": "https://entryboss.cc/races/32117",
-    "source": "EntryBoss",
-    "category": ""
-  },
-  {
-    "eventName": "Eastern Gardens Criterium Series: Race 2 CANCELLED",
-    "eventDate": "2026-12-19T00:00:00Z",
-    "clubName": "Geelong Cycling Club",
-    "state": "VIC",
-    "eventUrl": "https://entryboss.cc/races/32632",
-    "source": "EntryBoss",
-    "category": ""
-  },
-  {
-    "eventName": "R19 - Sat - VU Criterium (Christmas Classic \u0026 FCCxCCC Round 2)",
-    "eventDate": "2026-12-19T00:00:00Z",
-    "clubName": "Footscray Cycling Club",
-    "state": "VIC",
-    "eventUrl": "https://entryboss.cc/races/33038",
-    "source": "EntryBoss",
-    "category": ""
-  },
-  {
-    "eventName": "XMAS Handicap @ METEC - GSR then top 5 per grade HCP. Free BBQ \u0026 Raffle",
-    "eventDate": "2026-12-19T00:00:00Z",
-    "clubName": "Eastern Cycling Club",
-    "state": "VIC",
-    "eventUrl": "https://entryboss.cc/races/33164",
-    "source": "EntryBoss",
-    "category": ""
-  },
-  {
     "eventName": "Junior Clinic @ Preston Velodrome",
     "eventDate": "2026-12-20T00:00:00Z",
     "clubName": "Brunswick Cycling Club",
@@ -90,6 +54,33 @@
     "category": ""
   },
   {
+    "eventName": "2026 Victorian Senior ITT State Championships",
+    "eventDate": "2026-12-22T00:00:00Z",
+    "clubName": "AusCycling (Victoria)",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/2026-victorian-senior-itt-state-championships-2026-12-22-1",
+    "source": "Buncheur",
+    "category": "Individual Time Trial"
+  },
+  {
+    "eventName": "Brunswick Tuesday Night Track Racing at DISC",
+    "eventDate": "2026-12-22T00:00:00Z",
+    "clubName": "Brunswick Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/brunswick-tuesday-night-track-racing-at-disc-2026-12-22-1",
+    "source": "Buncheur",
+    "category": "Track Carnival"
+  },
+  {
+    "eventName": "Eastern Cycling Club Summer Series Criterium - METEC",
+    "eventDate": "2026-12-22T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-summer-series-criterium-metec-2026-12-22-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "Criterium - Wednesday Graded scratch races @ The Loop",
     "eventDate": "2026-12-23T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -97,6 +88,15 @@
     "eventUrl": "https://entryboss.cc/races/31507",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Eastern Cycling Club Wednesday Criterium - The Loop",
+    "eventDate": "2026-12-23T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-wednesday-criterium-the-loop-2026-12-23-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "2026 Shepparton Christmas Track Carnival ft 2027 U15 Points State Championships",
@@ -117,6 +117,24 @@
     "category": ""
   },
   {
+    "eventName": "2026 Shepparton Christmas Track Carnival",
+    "eventDate": "2026-12-27T00:00:00Z",
+    "clubName": "AusCycling (Victoria)",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/2026-shepparton-christmas-track-carnival-2026-12-27-1",
+    "source": "Buncheur",
+    "category": "Track Carnival"
+  },
+  {
+    "eventName": "Eastern Cycling Club Criterium - Rocco Drive",
+    "eventDate": "2026-12-27T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-criterium-rocco-drive-2026-12-27-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "2026 Bendigo \u0026 District Cycling Club Christmas Track Carnival ft 2027 U17's Points State Championships",
     "eventDate": "2026-12-28T00:00:00Z",
     "clubName": "AusCycling (Victoria)",
@@ -124,6 +142,15 @@
     "eventUrl": "https://entryboss.cc/races/32454",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "2026 Bendigo Christmas Track Carnival",
+    "eventDate": "2026-12-28T00:00:00Z",
+    "clubName": "AusCycling (Victoria)",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/2026-bendigo-christmas-track-carnival-2026-12-28-1",
+    "source": "Buncheur",
+    "category": "Track Carnival"
   },
   {
     "eventName": "2026 Castlemaine Christmas Carnival ft 2027 Masters Scratch State Championships",
@@ -135,6 +162,15 @@
     "category": ""
   },
   {
+    "eventName": "2026 Castlemaine Christmas Carnival",
+    "eventDate": "2026-12-29T00:00:00Z",
+    "clubName": "AusCycling (Victoria)",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/2026-castlemaine-christmas-carnival-2026-12-29-1",
+    "source": "Buncheur",
+    "category": "Track Carnival"
+  },
+  {
     "eventName": "Criterium - Wednesday Graded scratch races @ The Loop",
     "eventDate": "2026-12-30T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -142,6 +178,15 @@
     "eventUrl": "https://entryboss.cc/races/31508",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Eastern Cycling Club Wednesday Criterium - The Loop",
+    "eventDate": "2026-12-30T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-wednesday-criterium-the-loop-2026-12-30-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "Criterium - Graded scratch races @ Casey",
@@ -153,6 +198,15 @@
     "category": ""
   },
   {
+    "eventName": "Eastern Cycling Club Criterium - Casey Fields",
+    "eventDate": "2027-01-02T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-criterium-casey-fields-2027-01-02-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "CCW Summer Series GSR @ METEC",
     "eventDate": "2027-01-05T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -160,6 +214,15 @@
     "eventUrl": "https://entryboss.cc/races/31488",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Eastern Cycling Club Summer Series Criterium - METEC",
+    "eventDate": "2027-01-05T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-summer-series-criterium-metec-2027-01-05-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "Criterium - Wednesday Graded scratch races @ The Loop",
@@ -171,6 +234,15 @@
     "category": ""
   },
   {
+    "eventName": "Eastern Cycling Club Wednesday Criterium - The Loop",
+    "eventDate": "2027-01-06T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-wednesday-criterium-the-loop-2027-01-06-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "R20 - Sat - VU Criterium (FCC x CCC - Race 3)",
     "eventDate": "2027-01-09T00:00:00Z",
     "clubName": "Footscray Cycling Club",
@@ -178,6 +250,15 @@
     "eventUrl": "https://entryboss.cc/races/33039",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Victoria University Criterium - FCC x CCC Series Race 3",
+    "eventDate": "2027-01-09T00:00:00Z",
+    "clubName": "Footscray Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/victoria-university-criterium-fcc-x-ccc-series-race-3-2027-01-09-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "Criterium - Graded scratch races @ Holloway Drive",
@@ -189,6 +270,15 @@
     "category": ""
   },
   {
+    "eventName": "Eastern Cycling Club Criterium - Holloway Drive",
+    "eventDate": "2027-01-10T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-criterium-holloway-drive-2027-01-10-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "Profile Racing BSX2027",
     "eventDate": "2027-01-11T00:00:00Z",
     "clubName": "BSX",
@@ -196,6 +286,15 @@
     "eventUrl": "https://entryboss.cc/races/33268",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "BSX 2027 Charity BMX Race",
+    "eventDate": "2027-01-11T00:00:00Z",
+    "clubName": "BSX",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/bsx-2027-charity-bmx-race-2027-01-11-1",
+    "source": "Buncheur",
+    "category": "BMX"
   },
   {
     "eventName": "CCW Summer Series GSR @ METEC",
@@ -207,6 +306,15 @@
     "category": ""
   },
   {
+    "eventName": "Eastern Cycling Club Summer Series Criterium - METEC",
+    "eventDate": "2027-01-12T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-summer-series-criterium-metec-2027-01-12-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "Criterium - Wednesday Graded scratch races @ The Loop",
     "eventDate": "2027-01-13T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -214,6 +322,15 @@
     "eventUrl": "https://entryboss.cc/races/33335",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Eastern Cycling Club Wednesday Criterium - The Loop",
+    "eventDate": "2027-01-13T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-wednesday-criterium-the-loop-2027-01-13-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "MMBCC SRRS - Handicap RR - Course 15 - 25km",
@@ -232,6 +349,33 @@
     "eventUrl": "https://entryboss.cc/races/33309",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Bendigo Track Night - Hairem Scarem",
+    "eventDate": "2027-01-14T00:00:00Z",
+    "clubName": "Bendigo \u0026 District Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/bendigo-track-night-hairem-scarem-2027-01-14-1",
+    "source": "Buncheur",
+    "category": "Track Carnival"
+  },
+  {
+    "eventName": "Mansfield Summer Road Race Series - Handicap - Course 15",
+    "eventDate": "2027-01-14T00:00:00Z",
+    "clubName": "Mansfield Mt Buller Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/mansfield-summer-road-race-series-handicap-course-15-2027-01-14-1",
+    "source": "Buncheur",
+    "category": "Handicap"
+  },
+  {
+    "eventName": "Victorian Enduro Tour 2027 - Round 1 - Mt Buller",
+    "eventDate": "2027-01-16T00:00:00Z",
+    "clubName": "Victorian Enduro Tour",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/victorian-enduro-tour-2027-round-1-mt-buller-2027-01-16-1",
+    "source": "Buncheur",
+    "category": "Enduro MTB"
   },
   {
     "eventName": "Glenvale Criterium",
@@ -261,6 +405,24 @@
     "category": ""
   },
   {
+    "eventName": "Eastern Cycling Club Criterium - METEC",
+    "eventDate": "2027-01-17T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-criterium-metec-2027-01-17-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Glenvale Criterium",
+    "eventDate": "2027-01-17T00:00:00Z",
+    "clubName": "Carnegie Caulfield CC",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/glenvale-criterium-2027-01-17-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "CCW Summer Series GSR @ METEC",
     "eventDate": "2027-01-19T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -270,6 +432,15 @@
     "category": ""
   },
   {
+    "eventName": "Eastern Cycling Club Summer Series Criterium - METEC",
+    "eventDate": "2027-01-19T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-summer-series-criterium-metec-2027-01-19-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "Criterium - Wednesday Graded scratch races @ The Loop",
     "eventDate": "2027-01-20T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -277,6 +448,15 @@
     "eventUrl": "https://entryboss.cc/races/33336",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Eastern Cycling Club Wednesday Criterium - The Loop",
+    "eventDate": "2027-01-20T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-wednesday-criterium-the-loop-2027-01-20-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "MMBCC SRRS - Handicap RR - Course 14 - 24km",
@@ -297,6 +477,24 @@
     "category": ""
   },
   {
+    "eventName": "Bendigo Track Night - McCaig Airconditioning",
+    "eventDate": "2027-01-21T00:00:00Z",
+    "clubName": "Bendigo \u0026 District Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/bendigo-track-night-mccaig-airconditioning-2027-01-21-1",
+    "source": "Buncheur",
+    "category": "Track Carnival"
+  },
+  {
+    "eventName": "Mansfield Summer Road Race Series - Handicap - Course 14",
+    "eventDate": "2027-01-21T00:00:00Z",
+    "clubName": "Mansfield Mt Buller Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/mansfield-summer-road-race-series-handicap-course-14-2027-01-21-1",
+    "source": "Buncheur",
+    "category": "Handicap"
+  },
+  {
     "eventName": "Eastern Gardens Criterium Series: Race 3",
     "eventDate": "2027-01-23T00:00:00Z",
     "clubName": "Geelong Cycling Club",
@@ -313,6 +511,33 @@
     "eventUrl": "https://entryboss.cc/races/33356",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Eastern Cycling Club Criterium - The Loop",
+    "eventDate": "2027-01-23T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-criterium-the-loop-2027-01-23-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Eastern Gardens Criterium Series: Race 3",
+    "eventDate": "2027-01-23T00:00:00Z",
+    "clubName": "Geelong Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-gardens-criterium-series-race-3-2027-01-23-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Victorian Downhill Series 2026/27 - Round 4 - Mt Beauty",
+    "eventDate": "2027-01-23T00:00:00Z",
+    "clubName": "Victorian Downhill Series",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/victorian-downhill-series-2026-27-round-4-mt-beauty-2027-01-23-1",
+    "source": "Buncheur",
+    "category": "Downhill MTB"
   },
   {
     "eventName": "Glenvale Criterium",
@@ -333,6 +558,15 @@
     "category": ""
   },
   {
+    "eventName": "Glenvale Criterium",
+    "eventDate": "2027-01-24T00:00:00Z",
+    "clubName": "Carnegie Caulfield CC",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/glenvale-criterium-2027-01-24-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "CCW Summer Series GSR @ METEC",
     "eventDate": "2027-01-26T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -351,6 +585,24 @@
     "category": ""
   },
   {
+    "eventName": "2027 Blackburn Australia Day Track Carnival",
+    "eventDate": "2027-01-26T00:00:00Z",
+    "clubName": "Blackburn Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/2027-blackburn-australia-day-track-carnival-2027-01-26-1",
+    "source": "Buncheur",
+    "category": "Track Carnival"
+  },
+  {
+    "eventName": "Eastern Cycling Club Summer Series Criterium - METEC",
+    "eventDate": "2027-01-26T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-summer-series-criterium-metec-2027-01-26-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "Criterium - Wednesday Graded scratch races @ The Loop",
     "eventDate": "2027-01-27T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -358,6 +610,24 @@
     "eventUrl": "https://entryboss.cc/races/33337",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Cadel Evans Great Ocean Road Race 2027",
+    "eventDate": "2027-01-27T00:00:00Z",
+    "clubName": "Cadel Evans Great Ocean Road Race",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/cadel-evans-great-ocean-road-race-2027-01-27-1",
+    "source": "Buncheur",
+    "category": "Road Race"
+  },
+  {
+    "eventName": "Eastern Cycling Club Wednesday Criterium - The Loop",
+    "eventDate": "2027-01-27T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-wednesday-criterium-the-loop-2027-01-27-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "MMBCC SRRS - Handicap RR - Course 10 - 25km",
@@ -378,6 +648,24 @@
     "category": ""
   },
   {
+    "eventName": "Mansfield Summer Road Race Series - Handicap - Course 10",
+    "eventDate": "2027-01-28T00:00:00Z",
+    "clubName": "Mansfield Mt Buller Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/mansfield-summer-road-race-series-handicap-course-10-2027-01-28-1",
+    "source": "Buncheur",
+    "category": "Handicap"
+  },
+  {
+    "eventName": "Summer Criterium Series: Race 6",
+    "eventDate": "2027-01-28T00:00:00Z",
+    "clubName": "Geelong Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/summer-criterium-series-race-6-2027-01-28-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "2027 Preston Track Carnival ft Scratch \u0026 Elimination State Championships - Victoria",
     "eventDate": "2027-01-30T00:00:00Z",
     "clubName": "Preston Cycling Club",
@@ -394,6 +682,33 @@
     "eventUrl": "https://entryboss.cc/races/33357",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "2027 Preston Track Carnival",
+    "eventDate": "2027-01-30T00:00:00Z",
+    "clubName": "Preston Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/2027-preston-track-carnival-2027-01-30-1",
+    "source": "Buncheur",
+    "category": "Track Carnival"
+  },
+  {
+    "eventName": "Eastern Cycling Club Criterium - Dunlop Road",
+    "eventDate": "2027-01-30T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-criterium-dunlop-road-2027-01-30-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "TAC People's Ride 2027 - Cadel Evans Great Ocean Road Race",
+    "eventDate": "2027-01-30T00:00:00Z",
+    "clubName": "Cadel Evans Great Ocean Road Race",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/tac-peoples-ride-2027-cadel-evans-great-ocean-road-race-2027-01-30-1",
+    "source": "Buncheur",
+    "category": "Fondo"
   },
   {
     "eventName": "Glenvale Criterium",
@@ -432,6 +747,24 @@
     "category": ""
   },
   {
+    "eventName": "Brunswick Junior Clinic - Preston Velodrome",
+    "eventDate": "2027-01-31T00:00:00Z",
+    "clubName": "Brunswick Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/brunswick-junior-clinic-preston-velodrome-2027-01-31-1",
+    "source": "Buncheur",
+    "category": "Training Session"
+  },
+  {
+    "eventName": "Glenvale Criterium",
+    "eventDate": "2027-01-31T00:00:00Z",
+    "clubName": "Carnegie Caulfield CC",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/glenvale-criterium-2027-01-31-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "CCW Summer Series GSR @ METEC",
     "eventDate": "2027-02-02T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -441,6 +774,15 @@
     "category": ""
   },
   {
+    "eventName": "Eastern Cycling Club Summer Series Criterium - METEC",
+    "eventDate": "2027-02-02T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-summer-series-criterium-metec-2027-02-02-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "Criterium - Wednesday Graded scratch races @ The Loop",
     "eventDate": "2027-02-03T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -448,6 +790,15 @@
     "eventUrl": "https://entryboss.cc/races/33338",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Eastern Cycling Club Wednesday Criterium - The Loop",
+    "eventDate": "2027-02-03T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-wednesday-criterium-the-loop-2027-02-03-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "MMBCC SRRS - Handicap RR - Course 12 - 24km",
@@ -468,6 +819,42 @@
     "category": ""
   },
   {
+    "eventName": "Mansfield Summer Road Race Series - Handicap - Course 12",
+    "eventDate": "2027-02-04T00:00:00Z",
+    "clubName": "Mansfield Mt Buller Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/mansfield-summer-road-race-series-handicap-course-12-2027-02-04-1",
+    "source": "Buncheur",
+    "category": "Handicap"
+  },
+  {
+    "eventName": "Summer Criterium Series: Race 7",
+    "eventDate": "2027-02-04T00:00:00Z",
+    "clubName": "Geelong Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/summer-criterium-series-race-7-2027-02-04-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "2027 AusCycling DH National Series - Round 1, VIC",
+    "eventDate": "2027-02-05T00:00:00Z",
+    "clubName": "AusCycling",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-dh-national-series-round-1-vic-2027-02-05-1",
+    "source": "Buncheur",
+    "category": "Downhill MTB"
+  },
+  {
+    "eventName": "2027 AusCycling XCO National Series - XCC Sprint Race 1, VIC",
+    "eventDate": "2027-02-05T00:00:00Z",
+    "clubName": "AusCycling",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-xco-national-series-xcc-sprint-race-1-vic-2027-02-05-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
+  },
+  {
     "eventName": "Coburg Criterium #4 - inc. FCC x CCC Series #4",
     "eventDate": "2027-02-06T00:00:00Z",
     "clubName": "Coburg Cycling Club",
@@ -484,6 +871,42 @@
     "eventUrl": "https://entryboss.cc/races/33358",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "2027 AusCycling XCO National Series - Round 1, VIC",
+    "eventDate": "2027-02-06T00:00:00Z",
+    "clubName": "AusCycling",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-xco-national-series-round-1-vic-2027-02-06-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
+  },
+  {
+    "eventName": "Coburg Criterium 4 - FCC x CCC Series Race 4",
+    "eventDate": "2027-02-06T00:00:00Z",
+    "clubName": "Coburg Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/coburg-criterium-4-fcc-x-ccc-series-race-4-2027-02-06-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Eastern Cycling Club Criterium - Casey Fields",
+    "eventDate": "2027-02-06T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-criterium-casey-fields-2027-02-06-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Melbourne to Warrnambool 2027",
+    "eventDate": "2027-02-06T00:00:00Z",
+    "clubName": "Hertz ProVelo Super League",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/melbourne-to-warrnambool-2027-02-06-1",
+    "source": "Buncheur",
+    "category": "Road Race"
   },
   {
     "eventName": "Glenvale Criterium",
@@ -504,6 +927,33 @@
     "category": ""
   },
   {
+    "eventName": "2027 AusCycling XCO National Series - Round 2, VIC",
+    "eventDate": "2027-02-07T00:00:00Z",
+    "clubName": "AusCycling",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-xco-national-series-round-2-vic-2027-02-07-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
+  },
+  {
+    "eventName": "Brunswick Junior Clinic - Preston Velodrome",
+    "eventDate": "2027-02-07T00:00:00Z",
+    "clubName": "Brunswick Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/brunswick-junior-clinic-preston-velodrome-2027-02-07-1",
+    "source": "Buncheur",
+    "category": "Training Session"
+  },
+  {
+    "eventName": "Glenvale Criterium",
+    "eventDate": "2027-02-07T00:00:00Z",
+    "clubName": "Carnegie Caulfield CC",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/glenvale-criterium-2027-02-07-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "CCW Summer Series GSR @ METEC",
     "eventDate": "2027-02-09T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -513,6 +963,15 @@
     "category": ""
   },
   {
+    "eventName": "Eastern Cycling Club Summer Series Criterium - METEC",
+    "eventDate": "2027-02-09T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-summer-series-criterium-metec-2027-02-09-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "Criterium - Wednesday Graded scratch races @ The Loop",
     "eventDate": "2027-02-10T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -520,6 +979,15 @@
     "eventUrl": "https://entryboss.cc/races/33339",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Eastern Cycling Club Wednesday Criterium - The Loop",
+    "eventDate": "2027-02-10T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-wednesday-criterium-the-loop-2027-02-10-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "MMBCC SRRS - Bakker Plumbing Hcp - Course 13 - 29km",
@@ -540,6 +1008,24 @@
     "category": ""
   },
   {
+    "eventName": "Mansfield Summer Road Race Series - Bakker Plumbing Handicap - Course 13",
+    "eventDate": "2027-02-11T00:00:00Z",
+    "clubName": "Mansfield Mt Buller Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/mansfield-summer-road-race-series-bakker-plumbing-handicap-course-13-2027-02-11-1",
+    "source": "Buncheur",
+    "category": "Handicap"
+  },
+  {
+    "eventName": "Summer Criterium Series: Race 8",
+    "eventDate": "2027-02-11T00:00:00Z",
+    "clubName": "Geelong Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/summer-criterium-series-race-8-2027-02-11-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "Hanging Rock Handicap - Women's Race 2027-02-13",
     "eventDate": "2027-02-13T00:00:00Z",
     "clubName": "Hawthorn Cycling Club",
@@ -547,6 +1033,15 @@
     "eventUrl": "https://entryboss.cc/races/33206",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Hanging Rock Women's Handicap 2027",
+    "eventDate": "2027-02-13T00:00:00Z",
+    "clubName": "Hawthorn Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/hanging-rock-womens-handicap-2027-02-13-1",
+    "source": "Buncheur",
+    "category": "Handicap"
   },
   {
     "eventName": "Glenvale Criterium",
@@ -576,6 +1071,42 @@
     "category": ""
   },
   {
+    "eventName": "Brunswick Junior Clinic - Preston Velodrome",
+    "eventDate": "2027-02-14T00:00:00Z",
+    "clubName": "Brunswick Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/brunswick-junior-clinic-preston-velodrome-2027-02-14-1",
+    "source": "Buncheur",
+    "category": "Training Session"
+  },
+  {
+    "eventName": "Eastern Cycling Club Criterium - Bazalgette",
+    "eventDate": "2027-02-14T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-criterium-bazalgette-2027-02-14-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Glenvale Criterium",
+    "eventDate": "2027-02-14T00:00:00Z",
+    "clubName": "Carnegie Caulfield CC",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/glenvale-criterium-2027-02-14-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Lake Hume Cycle Challenge 2027",
+    "eventDate": "2027-02-14T00:00:00Z",
+    "clubName": "Lake Hume Cycle Challenge",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/lake-hume-cycle-challenge-2027-02-14-1",
+    "source": "Buncheur",
+    "category": "Charity Ride"
+  },
+  {
     "eventName": "CCW Summer Series GSR @ METEC",
     "eventDate": "2027-02-16T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -594,6 +1125,33 @@
     "category": ""
   },
   {
+    "eventName": "2027 Oceania Track Championships",
+    "eventDate": "2027-02-16T00:00:00Z",
+    "clubName": "AusCycling",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/2027-oceania-track-championships-2027-02-16-1",
+    "source": "Buncheur",
+    "category": "Track Carnival"
+  },
+  {
+    "eventName": "Eastern Cycling Club Summer Series Criterium - METEC",
+    "eventDate": "2027-02-16T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-summer-series-criterium-metec-2027-02-16-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Sandown Summer ITT Series - Round 4 - 2-up Team Time Trial",
+    "eventDate": "2027-02-16T00:00:00Z",
+    "clubName": "Carnegie Caulfield CC",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/sandown-summer-itt-series-round-4-2-up-team-time-trial-2027-02-16-1",
+    "source": "Buncheur",
+    "category": "Team Time Trial"
+  },
+  {
     "eventName": "Criterium - Wednesday Graded scratch races @ The Loop",
     "eventDate": "2027-02-17T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -601,6 +1159,15 @@
     "eventUrl": "https://entryboss.cc/races/33340",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Eastern Cycling Club Wednesday Criterium - The Loop",
+    "eventDate": "2027-02-17T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-wednesday-criterium-the-loop-2027-02-17-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "MMBCC SRRS - Handicap RR - Course 9 - 22km",
@@ -612,6 +1179,15 @@
     "category": ""
   },
   {
+    "eventName": "Mansfield Summer Road Race Series - Handicap - Course 9",
+    "eventDate": "2027-02-18T00:00:00Z",
+    "clubName": "Mansfield Mt Buller Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/mansfield-summer-road-race-series-handicap-course-9-2027-02-18-1",
+    "source": "Buncheur",
+    "category": "Handicap"
+  },
+  {
     "eventName": "Eastern Gardens Criterium Series: Race 4",
     "eventDate": "2027-02-20T00:00:00Z",
     "clubName": "Geelong Cycling Club",
@@ -619,6 +1195,15 @@
     "eventUrl": "https://entryboss.cc/races/32634",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Eastern Gardens Criterium Series: Race 4",
+    "eventDate": "2027-02-20T00:00:00Z",
+    "clubName": "Geelong Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-gardens-criterium-series-race-4-2027-02-20-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "Apple Crumble, BCC Gravel Crit",
@@ -657,6 +1242,42 @@
     "category": ""
   },
   {
+    "eventName": "Apple Crumble - Brunswick CC Gravel Criterium 2027",
+    "eventDate": "2027-02-21T00:00:00Z",
+    "clubName": "Brunswick Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/apple-crumble-brunswick-cc-gravel-criterium-2027-02-21-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Brunswick Junior Clinic - Preston Velodrome",
+    "eventDate": "2027-02-21T00:00:00Z",
+    "clubName": "Brunswick Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/brunswick-junior-clinic-preston-velodrome-2027-02-21-1",
+    "source": "Buncheur",
+    "category": "Training Session"
+  },
+  {
+    "eventName": "Eastern Cycling Club Criterium - METEC",
+    "eventDate": "2027-02-21T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-criterium-metec-2027-02-21-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Glenvale Criterium",
+    "eventDate": "2027-02-21T00:00:00Z",
+    "clubName": "Carnegie Caulfield CC",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/glenvale-criterium-2027-02-21-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "CCW Summer Series GSR @ METEC",
     "eventDate": "2027-02-23T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -664,6 +1285,15 @@
     "eventUrl": "https://entryboss.cc/races/31495",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Eastern Cycling Club Summer Series Criterium - METEC",
+    "eventDate": "2027-02-23T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-summer-series-criterium-metec-2027-02-23-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "Criterium - Wednesday Graded scratch races @ The Loop",
@@ -675,6 +1305,15 @@
     "category": ""
   },
   {
+    "eventName": "Eastern Cycling Club Wednesday Criterium - The Loop",
+    "eventDate": "2027-02-24T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-wednesday-criterium-the-loop-2027-02-24-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "MMBCC SRRS - Handicap RR - Course 3 - 25km",
     "eventDate": "2027-02-25T00:00:00Z",
     "clubName": "Mansfield Mt Buller Cycling Club",
@@ -684,6 +1323,24 @@
     "category": ""
   },
   {
+    "eventName": "Mansfield Summer Road Race Series - Handicap - Course 3",
+    "eventDate": "2027-02-25T00:00:00Z",
+    "clubName": "Mansfield Mt Buller Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/mansfield-summer-road-race-series-handicap-course-3-2027-02-25-1",
+    "source": "Buncheur",
+    "category": "Handicap"
+  },
+  {
+    "eventName": "Very Special Ride 2027",
+    "eventDate": "2027-02-26T00:00:00Z",
+    "clubName": "Very Special Ride",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/very-special-ride-2027-02-26-1",
+    "source": "Buncheur",
+    "category": "Charity Ride"
+  },
+  {
     "eventName": "Criterium - Graded scratch races @ The Loop",
     "eventDate": "2027-02-27T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -691,6 +1348,24 @@
     "eventUrl": "https://entryboss.cc/races/33361",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Eastern Cycling Club Criterium - The Loop",
+    "eventDate": "2027-02-27T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-criterium-the-loop-2027-02-27-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Otway Odyssey and Great Otway Gravel Grind 2027",
+    "eventDate": "2027-02-27T00:00:00Z",
+    "clubName": "Rapid Ascent",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/otway-odyssey-and-great-otway-gravel-grind-2027-02-27-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
   },
   {
     "eventName": "Glenvale Criterium",
@@ -720,6 +1395,33 @@
     "category": ""
   },
   {
+    "eventName": "2027 AusCycling BMX State Series VIC - Round 1 Knox",
+    "eventDate": "2027-02-28T00:00:00Z",
+    "clubName": "AusCycling (Victoria)",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-bmx-state-series-vic-round-1-knox-2027-02-28-1",
+    "source": "Buncheur",
+    "category": "BMX"
+  },
+  {
+    "eventName": "Brunswick Junior Clinic - Preston Velodrome",
+    "eventDate": "2027-02-28T00:00:00Z",
+    "clubName": "Brunswick Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/brunswick-junior-clinic-preston-velodrome-2027-02-28-1",
+    "source": "Buncheur",
+    "category": "Training Session"
+  },
+  {
+    "eventName": "Glenvale Criterium",
+    "eventDate": "2027-02-28T00:00:00Z",
+    "clubName": "Carnegie Caulfield CC",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/glenvale-criterium-2027-02-28-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "CCW Summer Series GSR @ METEC",
     "eventDate": "2027-03-02T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -727,6 +1429,15 @@
     "eventUrl": "https://entryboss.cc/races/32452",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Eastern Cycling Club Summer Series Criterium - METEC",
+    "eventDate": "2027-03-02T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-summer-series-criterium-metec-2027-03-02-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "Criterium - Wednesday Graded scratch races @ The Loop",
@@ -738,6 +1449,15 @@
     "category": ""
   },
   {
+    "eventName": "Eastern Cycling Club Wednesday Criterium - The Loop",
+    "eventDate": "2027-03-03T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-wednesday-criterium-the-loop-2027-03-03-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "MMBCC SRRS - Handicap RR - Course 21 - 32km",
     "eventDate": "2027-03-04T00:00:00Z",
     "clubName": "Mansfield Mt Buller Cycling Club",
@@ -747,6 +1467,15 @@
     "category": ""
   },
   {
+    "eventName": "Mansfield Summer Road Race Series - Handicap - Course 21",
+    "eventDate": "2027-03-04T00:00:00Z",
+    "clubName": "Mansfield Mt Buller Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/mansfield-summer-road-race-series-handicap-course-21-2027-03-04-1",
+    "source": "Buncheur",
+    "category": "Handicap"
+  },
+  {
     "eventName": "Criterium - Graded scratch races @ Casey",
     "eventDate": "2027-03-06T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -754,6 +1483,15 @@
     "eventUrl": "https://entryboss.cc/races/33362",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Eastern Cycling Club Criterium - Casey Fields",
+    "eventDate": "2027-03-06T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-criterium-casey-fields-2027-03-06-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "Glenvale Criterium",
@@ -774,6 +1512,33 @@
     "category": ""
   },
   {
+    "eventName": "Brunswick Junior Clinic - Preston Velodrome",
+    "eventDate": "2027-03-07T00:00:00Z",
+    "clubName": "Brunswick Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/brunswick-junior-clinic-preston-velodrome-2027-03-07-1",
+    "source": "Buncheur",
+    "category": "Training Session"
+  },
+  {
+    "eventName": "Glenvale Criterium",
+    "eventDate": "2027-03-07T00:00:00Z",
+    "clubName": "Carnegie Caulfield CC",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/glenvale-criterium-2027-03-07-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Peaks Challenge Falls Creek 2027",
+    "eventDate": "2027-03-07T00:00:00Z",
+    "clubName": "Bicycle Network",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/peaks-challenge-falls-creek-2027-03-07-1",
+    "source": "Buncheur",
+    "category": "Fondo"
+  },
+  {
     "eventName": "CCW Summer Series GSR @ METEC",
     "eventDate": "2027-03-09T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -783,6 +1548,15 @@
     "category": ""
   },
   {
+    "eventName": "Eastern Cycling Club Summer Series Criterium - METEC",
+    "eventDate": "2027-03-09T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-summer-series-criterium-metec-2027-03-09-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "Criterium - Wednesday Graded scratch races @ The Loop",
     "eventDate": "2027-03-10T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -790,6 +1564,15 @@
     "eventUrl": "https://entryboss.cc/races/33343",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Eastern Cycling Club Wednesday Criterium - The Loop",
+    "eventDate": "2027-03-10T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-wednesday-criterium-the-loop-2027-03-10-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "MMBCC SRRS - Handicap RR - Course 14 - 24km",
@@ -808,6 +1591,24 @@
     "eventUrl": "https://entryboss.cc/races/32873",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Mansfield Summer Road Race Series - Handicap - Course 14",
+    "eventDate": "2027-03-11T00:00:00Z",
+    "clubName": "Mansfield Mt Buller Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/mansfield-summer-road-race-series-handicap-course-14-2027-03-11-1",
+    "source": "Buncheur",
+    "category": "Handicap"
+  },
+  {
+    "eventName": "Summer Criterium Series: Race 9",
+    "eventDate": "2027-03-11T00:00:00Z",
+    "clubName": "Geelong Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/summer-criterium-series-race-9-2027-03-11-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "Glenvale Criterium",
@@ -837,6 +1638,42 @@
     "category": ""
   },
   {
+    "eventName": "Brunswick Junior Clinic - Preston Velodrome",
+    "eventDate": "2027-03-14T00:00:00Z",
+    "clubName": "Brunswick Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/brunswick-junior-clinic-preston-velodrome-2027-03-14-1",
+    "source": "Buncheur",
+    "category": "Training Session"
+  },
+  {
+    "eventName": "Eastern Cycling Club Criterium - Rocco Drive",
+    "eventDate": "2027-03-14T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-criterium-rocco-drive-2027-03-14-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Glenvale Criterium",
+    "eventDate": "2027-03-14T00:00:00Z",
+    "clubName": "Carnegie Caulfield CC",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/glenvale-criterium-2027-03-14-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Riverina Highlands 4 X 3 Cross Country MTB Series - Round 1 - Beechworth",
+    "eventDate": "2027-03-14T00:00:00Z",
+    "clubName": "MTB Wagga",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/riverina-highlands-4-x-3-cross-country-mtb-series-round-1-beechworth-2027-03-14-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
+  },
+  {
     "eventName": "CCW Summer Series GSR @ METEC",
     "eventDate": "2027-03-16T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -855,6 +1692,24 @@
     "category": ""
   },
   {
+    "eventName": "Eastern Cycling Club Summer Series Criterium - METEC",
+    "eventDate": "2027-03-16T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-summer-series-criterium-metec-2027-03-16-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Sandown Summer ITT Series - Round 5 - 4-up Team Time Trial",
+    "eventDate": "2027-03-16T00:00:00Z",
+    "clubName": "Carnegie Caulfield CC",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/sandown-summer-itt-series-round-5-4-up-team-time-trial-2027-03-16-1",
+    "source": "Buncheur",
+    "category": "Team Time Trial"
+  },
+  {
     "eventName": "Criterium - Wednesday Graded scratch races @ The Loop",
     "eventDate": "2027-03-17T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -862,6 +1717,15 @@
     "eventUrl": "https://entryboss.cc/races/33344",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Eastern Cycling Club Wednesday Criterium - The Loop",
+    "eventDate": "2027-03-17T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-wednesday-criterium-the-loop-2027-03-17-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "MMBCC SRRS - Handicap RR - Course 5 - 25km",
@@ -880,6 +1744,24 @@
     "eventUrl": "https://entryboss.cc/races/32874",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Mansfield Summer Road Race Series - Handicap - Course 5",
+    "eventDate": "2027-03-18T00:00:00Z",
+    "clubName": "Mansfield Mt Buller Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/mansfield-summer-road-race-series-handicap-course-5-2027-03-18-1",
+    "source": "Buncheur",
+    "category": "Handicap"
+  },
+  {
+    "eventName": "Summer Criterium Series: Race 10",
+    "eventDate": "2027-03-18T00:00:00Z",
+    "clubName": "Geelong Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/summer-criterium-series-race-10-2027-03-18-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "Glenvale Criterium",
@@ -909,6 +1791,33 @@
     "category": ""
   },
   {
+    "eventName": "Brunswick Junior Clinic - Preston Velodrome",
+    "eventDate": "2027-03-21T00:00:00Z",
+    "clubName": "Brunswick Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/brunswick-junior-clinic-preston-velodrome-2027-03-21-1",
+    "source": "Buncheur",
+    "category": "Training Session"
+  },
+  {
+    "eventName": "Eastern Cycling Club Criterium - Holloway Drive",
+    "eventDate": "2027-03-21T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-criterium-holloway-drive-2027-03-21-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Glenvale Criterium",
+    "eventDate": "2027-03-21T00:00:00Z",
+    "clubName": "Carnegie Caulfield CC",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/glenvale-criterium-2027-03-21-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "CCW Summer Series GSR @ METEC with Fresh Crits 7 in 7",
     "eventDate": "2027-03-23T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -916,6 +1825,15 @@
     "eventUrl": "https://entryboss.cc/races/31498",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Eastern Cycling Club Summer Series Criterium - METEC",
+    "eventDate": "2027-03-23T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-summer-series-criterium-metec-2027-03-23-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "Criterium - Wednesday Graded scratch races @ The Loop",
@@ -927,6 +1845,15 @@
     "category": ""
   },
   {
+    "eventName": "Eastern Cycling Club Wednesday Criterium - The Loop",
+    "eventDate": "2027-03-24T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-wednesday-criterium-the-loop-2027-03-24-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "MMBCC SRRS - Handicap RR - Course 1 - 21km",
     "eventDate": "2027-03-25T00:00:00Z",
     "clubName": "Mansfield Mt Buller Cycling Club",
@@ -934,6 +1861,15 @@
     "eventUrl": "https://entryboss.cc/races/32015",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Mansfield Summer Road Race Series - Handicap - Course 1",
+    "eventDate": "2027-03-25T00:00:00Z",
+    "clubName": "Mansfield Mt Buller Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/mansfield-summer-road-race-series-handicap-course-1-2027-03-25-1",
+    "source": "Buncheur",
+    "category": "Handicap"
   },
   {
     "eventName": "Criterium - Graded scratch races @ METEC",
@@ -945,6 +1881,15 @@
     "category": ""
   },
   {
+    "eventName": "Eastern Cycling Club Criterium - METEC",
+    "eventDate": "2027-03-27T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-criterium-metec-2027-03-27-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "CCW Summer Series GSR @ METEC",
     "eventDate": "2027-03-30T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -952,6 +1897,15 @@
     "eventUrl": "https://entryboss.cc/races/31499",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Eastern Cycling Club Summer Series Criterium - METEC",
+    "eventDate": "2027-03-30T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-summer-series-criterium-metec-2027-03-30-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "Criterium - Wednesday Graded scratch races @ The Loop",
@@ -963,6 +1917,15 @@
     "category": ""
   },
   {
+    "eventName": "Eastern Cycling Club Wednesday Criterium - The Loop",
+    "eventDate": "2027-03-31T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-wednesday-criterium-the-loop-2027-03-31-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "MMBCC SRRS - Handicap RR - Course 3 - 25km",
     "eventDate": "2027-04-01T00:00:00Z",
     "clubName": "Mansfield Mt Buller Cycling Club",
@@ -970,6 +1933,15 @@
     "eventUrl": "https://entryboss.cc/races/32017",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Mansfield Summer Road Race Series - Handicap - Course 3",
+    "eventDate": "2027-04-01T00:00:00Z",
+    "clubName": "Mansfield Mt Buller Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/mansfield-summer-road-race-series-handicap-course-3-2027-04-01-1",
+    "source": "Buncheur",
+    "category": "Handicap"
   },
   {
     "eventName": "Club Championships : Road Race",
@@ -990,6 +1962,33 @@
     "category": ""
   },
   {
+    "eventName": "Eastern Cycling Club Criterium - Casey Fields",
+    "eventDate": "2027-04-03T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-criterium-casey-fields-2027-04-03-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Geelong CC Club Championships - Road Race 2027",
+    "eventDate": "2027-04-03T00:00:00Z",
+    "clubName": "Geelong Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/geelong-cc-club-championships-road-race-2027-04-03-1",
+    "source": "Buncheur",
+    "category": "Road Race"
+  },
+  {
+    "eventName": "Murray to Moyne Cycle Relay 2027",
+    "eventDate": "2027-04-03T00:00:00Z",
+    "clubName": "Murray to Moyne",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/murray-to-moyne-cycle-relay-2027-04-03-1",
+    "source": "Buncheur",
+    "category": "Charity Ride"
+  },
+  {
     "eventName": "Criterium - Wednesday Graded scratch races @ The Loop",
     "eventDate": "2027-04-07T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -997,6 +1996,15 @@
     "eventUrl": "https://entryboss.cc/races/33347",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Eastern Cycling Club Wednesday Criterium - The Loop",
+    "eventDate": "2027-04-07T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-wednesday-criterium-the-loop-2027-04-07-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "Kermesse - Graded scratch races @ Yarra Glen (Clockwise)",
@@ -1008,6 +2016,33 @@
     "category": ""
   },
   {
+    "eventName": "Bass Coast Cycle Challenge 2027",
+    "eventDate": "2027-04-10T00:00:00Z",
+    "clubName": "Bass Coast Cycle Challenge",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/bass-coast-cycle-challenge-2027-04-10-1",
+    "source": "Buncheur",
+    "category": "Charity Ride"
+  },
+  {
+    "eventName": "Eastern Cycling Club Kermesse - Yarra Glen",
+    "eventDate": "2027-04-10T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-kermesse-yarra-glen-2027-04-10-1",
+    "source": "Buncheur",
+    "category": "Kermesse"
+  },
+  {
+    "eventName": "Ride the Ranges Euroa 2027",
+    "eventDate": "2027-04-11T00:00:00Z",
+    "clubName": "Rotary Club of Euroa",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/ride-the-ranges-euroa-2027-04-11-1",
+    "source": "Buncheur",
+    "category": "Charity Ride"
+  },
+  {
     "eventName": "Criterium - Wednesday Graded scratch races @ The Loop",
     "eventDate": "2027-04-14T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -1015,6 +2050,15 @@
     "eventUrl": "https://entryboss.cc/races/33348",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Eastern Cycling Club Wednesday Criterium - The Loop",
+    "eventDate": "2027-04-14T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-wednesday-criterium-the-loop-2027-04-14-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "Criterium - Graded scratch races @ Holloway Drive",
@@ -1026,6 +2070,15 @@
     "category": ""
   },
   {
+    "eventName": "Eastern Cycling Club Criterium - Holloway Drive",
+    "eventDate": "2027-04-18T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-criterium-holloway-drive-2027-04-18-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "Criterium - Wednesday Graded scratch races @ The Loop",
     "eventDate": "2027-04-21T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -1033,6 +2086,15 @@
     "eventUrl": "https://entryboss.cc/races/33349",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Eastern Cycling Club Wednesday Criterium - The Loop",
+    "eventDate": "2027-04-21T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-wednesday-criterium-the-loop-2027-04-21-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "Apple Crumble, BCC Gravel Crit",
@@ -1053,6 +2115,33 @@
     "category": ""
   },
   {
+    "eventName": "Apple Crumble - Brunswick CC Gravel Criterium 2027",
+    "eventDate": "2027-04-24T00:00:00Z",
+    "clubName": "Brunswick Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/apple-crumble-brunswick-cc-gravel-criterium-2027-04-24-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Eastern Cycling Club Criterium - Dunlop Road",
+    "eventDate": "2027-04-24T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-criterium-dunlop-road-2027-04-24-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Great Ocean and Otway Classic Ride 2027",
+    "eventDate": "2027-04-24T00:00:00Z",
+    "clubName": "O2 Events",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/great-ocean-and-otway-classic-ride-2027-04-24-1",
+    "source": "Buncheur",
+    "category": "Fondo"
+  },
+  {
     "eventName": "Criterium - Wednesday Graded scratch races @ The Loop",
     "eventDate": "2027-04-28T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -1060,6 +2149,15 @@
     "eventUrl": "https://entryboss.cc/races/33350",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Eastern Cycling Club Wednesday Criterium - The Loop",
+    "eventDate": "2027-04-28T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-wednesday-criterium-the-loop-2027-04-28-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "Criterium - Graded scratch races @ Casey",
@@ -1071,6 +2169,15 @@
     "category": ""
   },
   {
+    "eventName": "Eastern Cycling Club Criterium - Casey Fields",
+    "eventDate": "2027-05-01T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-criterium-casey-fields-2027-05-01-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "Criterium - Wednesday Graded scratch races @ The Loop",
     "eventDate": "2027-05-05T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -1078,6 +2185,15 @@
     "eventUrl": "https://entryboss.cc/races/33351",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Eastern Cycling Club Wednesday Criterium - The Loop",
+    "eventDate": "2027-05-05T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-wednesday-criterium-the-loop-2027-05-05-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "Criterium - Wednesday Graded scratch races @ The Loop",
@@ -1089,6 +2205,15 @@
     "category": ""
   },
   {
+    "eventName": "Eastern Cycling Club Wednesday Criterium - The Loop",
+    "eventDate": "2027-05-12T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-wednesday-criterium-the-loop-2027-05-12-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "2027 AusCycling BMX State Series - Rd2 Geelong",
     "eventDate": "2027-05-16T00:00:00Z",
     "clubName": "AusCycling (Victoria)",
@@ -1096,6 +2221,15 @@
     "eventUrl": "https://entryboss.cc/races/33282",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "2027 AusCycling BMX State Series VIC - Round 2 Geelong",
+    "eventDate": "2027-05-16T00:00:00Z",
+    "clubName": "AusCycling (Victoria)",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-bmx-state-series-vic-round-2-geelong-2027-05-16-1",
+    "source": "Buncheur",
+    "category": "BMX"
   },
   {
     "eventName": "Criterium - Wednesday Graded scratch races @ The Loop",
@@ -1107,6 +2241,15 @@
     "category": ""
   },
   {
+    "eventName": "Eastern Cycling Club Wednesday Criterium - The Loop",
+    "eventDate": "2027-05-19T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-wednesday-criterium-the-loop-2027-05-19-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "Criterium - Wednesday Graded scratch races @ The Loop",
     "eventDate": "2027-05-26T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -1114,5 +2257,41 @@
     "eventUrl": "https://entryboss.cc/races/33354",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Eastern Cycling Club Wednesday Criterium - The Loop",
+    "eventDate": "2027-05-26T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-wednesday-criterium-the-loop-2027-05-26-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Amy's Great Ocean Road Gran Fondo 2027",
+    "eventDate": "2027-09-12T00:00:00Z",
+    "clubName": "Amy's Gran Fondo",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/amys-great-ocean-road-gran-fondo-2027-09-12-1",
+    "source": "Buncheur",
+    "category": "Fondo"
+  },
+  {
+    "eventName": "United Energy Around the Bay 2027",
+    "eventDate": "2027-10-24T00:00:00Z",
+    "clubName": "Bicycle Network",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/united-energy-around-the-bay-2027-10-24-1",
+    "source": "Buncheur",
+    "category": "Fondo"
+  },
+  {
+    "eventName": "TAC Great Victorian Bike Ride 2027",
+    "eventDate": "2027-11-22T00:00:00Z",
+    "clubName": "Bicycle Network",
+    "state": "VIC",
+    "eventUrl": "https://www.buncheur.com/tac-great-victorian-bike-ride-2027-11-22-1",
+    "source": "Buncheur",
+    "category": "Bunch Ride"
   }
 ]

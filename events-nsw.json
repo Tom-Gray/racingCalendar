@@ -1,23 +1,5 @@
 [
   {
-    "eventName": "Pringles Road Race",
-    "eventDate": "2026-12-19T00:00:00Z",
-    "clubName": "Grafton Cycle Club",
-    "state": "NSW",
-    "eventUrl": "https://entryboss.cc/races/29166",
-    "source": "EntryBoss",
-    "category": ""
-  },
-  {
-    "eventName": "Randwick Cycling | Saturday Heffron Crits",
-    "eventDate": "2026-12-19T00:00:00Z",
-    "clubName": "Randwick Botany CC",
-    "state": "NSW",
-    "eventUrl": "https://www.buncheur.com/randwick-botany-cc-randwick-cycling--saturday-heffron-crits-5-9-10-1-1-6-1-1-3-1-1-1-1-2-1-2-1-1-3-2-1-1-1-1-1",
-    "source": "Buncheur",
-    "category": "Criterium"
-  },
-  {
     "eventName": "Collaborative Construction Solutions Pointscore Series - Race 3",
     "eventDate": "2026-12-20T00:00:00Z",
     "clubName": "Central Coast CC",
@@ -153,6 +135,15 @@
     "category": "Criterium"
   },
   {
+    "eventName": "Twilight Racing - Christmas Pizza Round",
+    "eventDate": "2026-12-23T00:00:00Z",
+    "clubName": "Tamworth Mountain Bikers",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/twilight-racing-christmas-pizza-round-2026-12-23-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
+  },
+  {
     "eventName": "Erina Bikeworx",
     "eventDate": "2026-12-27T00:00:00Z",
     "clubName": "Central Coast CC",
@@ -178,6 +169,24 @@
     "eventUrl": "https://www.buncheur.com/bankstown-sports-cc-sydney-christmas-carnivals-4-1",
     "source": "Buncheur",
     "category": "Track Carnival"
+  },
+  {
+    "eventName": "Erina Bikeworx Criterium",
+    "eventDate": "2026-12-27T00:00:00Z",
+    "clubName": "Central Coast CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/erina-bikeworx-criterium-2026-12-27-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2026-12-27T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2026-12-27-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "Sydney Christmas Carnivals - Day 2",
@@ -216,6 +225,24 @@
     "category": ""
   },
   {
+    "eventName": "Collaborative Construction Solutions Pointscore Series - Race 4 (Uphill Finish)",
+    "eventDate": "2027-01-03T00:00:00Z",
+    "clubName": "Central Coast CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/collaborative-construction-solutions-pointscore-series-race-4-uphill-finish-2027-01-03-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-01-03T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-01-03-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "CCCC Criterium Race",
     "eventDate": "2027-01-10T00:00:00Z",
     "clubName": "Central Coast CC",
@@ -223,6 +250,33 @@
     "eventUrl": "https://entryboss.cc/races/31781",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "CCCC Criterium Race",
+    "eventDate": "2027-01-10T00:00:00Z",
+    "clubName": "Central Coast CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/cccc-criterium-race-2027-01-10-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Tumut Cycle Classic 2027",
+    "eventDate": "2027-01-10T00:00:00Z",
+    "clubName": "Tumut Cycle Classic",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/tumut-cycle-classic-2027-01-10-1",
+    "source": "Buncheur",
+    "category": "Fondo"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-01-10T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-01-10-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "2026/27 DGV Sprint Grand Prix #2",
@@ -234,6 +288,24 @@
     "category": ""
   },
   {
+    "eventName": "2026/27 DGV Sprint Grand Prix #2",
+    "eventDate": "2027-01-16T00:00:00Z",
+    "clubName": "AusCycling (New South Wales)",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/2026-27-dgv-sprint-grand-prix-2-2027-01-16-1",
+    "source": "Buncheur",
+    "category": "Track Carnival"
+  },
+  {
+    "eventName": "Outlaw Downhill 2027 - Round 1 - Mount Coramba",
+    "eventDate": "2027-01-16T00:00:00Z",
+    "clubName": "On The Edge Events",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/outlaw-downhill-2027-round-1-mount-coramba-2027-01-16-1",
+    "source": "Buncheur",
+    "category": "Downhill MTB"
+  },
+  {
     "eventName": "CCCC Criterium Race",
     "eventDate": "2027-01-17T00:00:00Z",
     "clubName": "Central Coast CC",
@@ -243,6 +315,24 @@
     "category": ""
   },
   {
+    "eventName": "CCCC Criterium Race",
+    "eventDate": "2027-01-17T00:00:00Z",
+    "clubName": "Central Coast CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/cccc-criterium-race-2027-01-17-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-01-17T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-01-17-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "99 Bikes Criterium",
     "eventDate": "2027-01-24T00:00:00Z",
     "clubName": "Central Coast CC",
@@ -250,6 +340,42 @@
     "eventUrl": "https://entryboss.cc/races/31783",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "99 Bikes Criterium",
+    "eventDate": "2027-01-24T00:00:00Z",
+    "clubName": "Central Coast CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/99-bikes-criterium-2027-01-24-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-01-24T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-01-24-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "2027 AusCycling Elite, U19 \u0026 Para-cycling Track Championships - NSW",
+    "eventDate": "2027-01-28T00:00:00Z",
+    "clubName": "AusCycling (New South Wales)",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-elite-u19-para-cycling-track-championships-nsw-2027-01-28-1",
+    "source": "Buncheur",
+    "category": "Track Carnival"
+  },
+  {
+    "eventName": "2027 AusCycling U15 \u0026 U17 Track Championships - NSW",
+    "eventDate": "2027-01-28T00:00:00Z",
+    "clubName": "AusCycling (New South Wales)",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-u15-u17-track-championships-nsw-2027-01-28-1",
+    "source": "Buncheur",
+    "category": "Track Carnival"
   },
   {
     "eventName": "2027 AusCycling Elite, U19 \u0026 Para-cycling Track Championships - NSW",
@@ -279,6 +405,24 @@
     "category": ""
   },
   {
+    "eventName": "2027 NSW U15, U17, U19 \u0026 Elite Club Team Pursuit Championships",
+    "eventDate": "2027-01-30T00:00:00Z",
+    "clubName": "AusCycling (New South Wales)",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/2027-nsw-u15-u17-u19-elite-club-team-pursuit-championships-2027-01-30-1",
+    "source": "Buncheur",
+    "category": "Track Carnival"
+  },
+  {
+    "eventName": "Thredbo Gravity Series #2 - Oakley Cruiser Crusher",
+    "eventDate": "2027-01-30T00:00:00Z",
+    "clubName": "Thredbo",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/thredbo-gravity-series-2-oakley-cruiser-crusher-2027-01-30-1",
+    "source": "Buncheur",
+    "category": "Downhill MTB"
+  },
+  {
     "eventName": "Blooms The Chemist Saratoga – Race 2 [► Enduro]",
     "eventDate": "2027-01-31T00:00:00Z",
     "clubName": "Central Coast CC",
@@ -297,6 +441,33 @@
     "category": ""
   },
   {
+    "eventName": "2027 NSW U15, U17, U19 \u0026 Elite Club Team Sprint Championships",
+    "eventDate": "2027-01-31T00:00:00Z",
+    "clubName": "AusCycling (New South Wales)",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/2027-nsw-u15-u17-u19-elite-club-team-sprint-championships-2027-01-31-1",
+    "source": "Buncheur",
+    "category": "Track Carnival"
+  },
+  {
+    "eventName": "Blooms The Chemist Saratoga - Race 2 (Enduro)",
+    "eventDate": "2027-01-31T00:00:00Z",
+    "clubName": "Central Coast CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/blooms-the-chemist-saratoga-race-2-enduro-2027-01-31-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-01-31T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-01-31-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "Twilight Racing - INDIVIDUAL ROUND 1 ENTRY - Term 1 2027",
     "eventDate": "2027-02-03T00:00:00Z",
     "clubName": "Tamworth Mountain Bikers",
@@ -304,6 +475,24 @@
     "eventUrl": "https://entryboss.cc/races/33399",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Twilight Racing Round 1 - Term 1 2027",
+    "eventDate": "2027-02-03T00:00:00Z",
+    "clubName": "Tamworth Mountain Bikers",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/twilight-racing-round-1-term-1-2027-02-03-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
+  },
+  {
+    "eventName": "Australian Junior Track Series - Round 3 - Dunc Gray Velodrome",
+    "eventDate": "2027-02-06T00:00:00Z",
+    "clubName": "AusCycling",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/australian-junior-track-series-round-3-dunc-gray-velodrome-2027-02-06-1",
+    "source": "Buncheur",
+    "category": "Track Carnival"
   },
   {
     "eventName": "CCCC Criterium Race",
@@ -315,6 +504,33 @@
     "category": ""
   },
   {
+    "eventName": "CCCC Criterium Race",
+    "eventDate": "2027-02-07T00:00:00Z",
+    "clubName": "Central Coast CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/cccc-criterium-race-2027-02-07-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-02-07T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-02-07-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Cannonball MTB Festival 2027",
+    "eventDate": "2027-02-09T00:00:00Z",
+    "clubName": "Thredbo",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/cannonball-mtb-festival-2027-02-09-1",
+    "source": "Buncheur",
+    "category": "Downhill MTB"
+  },
+  {
     "eventName": "Twilight Racing - INDIVIDUAL ROUND 2 ENTRY - Term 1 2027",
     "eventDate": "2027-02-10T00:00:00Z",
     "clubName": "Tamworth Mountain Bikers",
@@ -322,6 +538,15 @@
     "eventUrl": "https://entryboss.cc/races/33400",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Twilight Racing Round 2 - Term 1 2027",
+    "eventDate": "2027-02-10T00:00:00Z",
+    "clubName": "Tamworth Mountain Bikers",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/twilight-racing-round-2-term-1-2027-02-10-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
   },
   {
     "eventName": "Collaborative Construction Solutions Pointscore Series - Race 5",
@@ -333,6 +558,24 @@
     "category": ""
   },
   {
+    "eventName": "Collaborative Construction Solutions Pointscore Series - Race 5",
+    "eventDate": "2027-02-14T00:00:00Z",
+    "clubName": "Central Coast CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/collaborative-construction-solutions-pointscore-series-race-5-2027-02-14-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-02-14T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-02-14-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "Twilight Racing - INDIVIDUAL ROUND 3 ENTRY - Term 1 2027",
     "eventDate": "2027-02-17T00:00:00Z",
     "clubName": "Tamworth Mountain Bikers",
@@ -340,6 +583,24 @@
     "eventUrl": "https://entryboss.cc/races/33401",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Twilight Racing Round 3 - Term 1 2027",
+    "eventDate": "2027-02-17T00:00:00Z",
+    "clubName": "Tamworth Mountain Bikers",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/twilight-racing-round-3-term-1-2027-02-17-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
+  },
+  {
+    "eventName": "Snowies MTB Festival 2027",
+    "eventDate": "2027-02-18T00:00:00Z",
+    "clubName": "In2Adventure",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/snowies-mtb-festival-2027-02-18-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
   },
   {
     "eventName": "2027 U9-U13 Track Championships | NSW - Dubbo",
@@ -351,6 +612,24 @@
     "category": ""
   },
   {
+    "eventName": "2027 AusCycling BMX Racing National Series - Round 1",
+    "eventDate": "2027-02-20T00:00:00Z",
+    "clubName": "AusCycling",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-bmx-racing-national-series-round-1-2027-02-20-1",
+    "source": "Buncheur",
+    "category": "BMX"
+  },
+  {
+    "eventName": "2027 U9-U13 Track Championships - NSW Dubbo",
+    "eventDate": "2027-02-20T00:00:00Z",
+    "clubName": "AusCycling (New South Wales)",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/2027-u9-u13-track-championships-nsw-dubbo-2027-02-20-1",
+    "source": "Buncheur",
+    "category": "Track Carnival"
+  },
+  {
     "eventName": "Central Coast Classic - Collaborative Construction Solutions",
     "eventDate": "2027-02-21T00:00:00Z",
     "clubName": "Central Coast CC",
@@ -360,6 +639,33 @@
     "category": ""
   },
   {
+    "eventName": "2027 AusCycling BMX Racing National Series - Round 2",
+    "eventDate": "2027-02-21T00:00:00Z",
+    "clubName": "AusCycling",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-bmx-racing-national-series-round-2-2027-02-21-1",
+    "source": "Buncheur",
+    "category": "BMX"
+  },
+  {
+    "eventName": "Central Coast Classic - Collaborative Construction Solutions",
+    "eventDate": "2027-02-21T00:00:00Z",
+    "clubName": "Central Coast CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/central-coast-classic-collaborative-construction-solutions-2027-02-21-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-02-21T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-02-21-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "Twilight Racing - INDIVIDUAL ROUND 4 ENTRY - Term 1 2027",
     "eventDate": "2027-02-24T00:00:00Z",
     "clubName": "Tamworth Mountain Bikers",
@@ -367,6 +673,24 @@
     "eventUrl": "https://entryboss.cc/races/33402",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Twilight Racing Round 4 - Term 1 2027",
+    "eventDate": "2027-02-24T00:00:00Z",
+    "clubName": "Tamworth Mountain Bikers",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/twilight-racing-round-4-term-1-2027-02-24-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
+  },
+  {
+    "eventName": "2027 AusCycling Masters Track Championships - NSW",
+    "eventDate": "2027-02-26T00:00:00Z",
+    "clubName": "AusCycling (New South Wales)",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-masters-track-championships-nsw-2027-02-26-1",
+    "source": "Buncheur",
+    "category": "Track Carnival"
   },
   {
     "eventName": "CCCC Criterium Race",
@@ -387,6 +711,33 @@
     "category": ""
   },
   {
+    "eventName": "CCCC Criterium Race",
+    "eventDate": "2027-02-28T00:00:00Z",
+    "clubName": "Central Coast CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/cccc-criterium-race-2027-02-28-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-02-28T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-02-28-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Boost Mobile Australian Mountain Biking Interschools 2027",
+    "eventDate": "2027-03-01T00:00:00Z",
+    "clubName": "Thredbo",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/boost-mobile-australian-mountain-biking-interschools-2027-03-01-1",
+    "source": "Buncheur",
+    "category": "Downhill MTB"
+  },
+  {
     "eventName": "Twilight Racing - INDIVIDUAL ROUND 5 ENTRY - Term 1 2027",
     "eventDate": "2027-03-03T00:00:00Z",
     "clubName": "Tamworth Mountain Bikers",
@@ -394,6 +745,24 @@
     "eventUrl": "https://entryboss.cc/races/33403",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Twilight Racing Round 5 - Term 1 2027",
+    "eventDate": "2027-03-03T00:00:00Z",
+    "clubName": "Tamworth Mountain Bikers",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/twilight-racing-round-5-term-1-2027-03-03-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
+  },
+  {
+    "eventName": "Gravel n Granite 2027",
+    "eventDate": "2027-03-05T00:00:00Z",
+    "clubName": "The Saddlers MTB Club",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/gravel-n-granite-2027-03-05-1",
+    "source": "Buncheur",
+    "category": "Fondo"
   },
   {
     "eventName": "CCCC Criterium Race  [▲Uphill Finish]",
@@ -405,6 +774,24 @@
     "category": ""
   },
   {
+    "eventName": "CCCC Criterium Race (Uphill Finish)",
+    "eventDate": "2027-03-07T00:00:00Z",
+    "clubName": "Central Coast CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/cccc-criterium-race-uphill-finish-2027-03-07-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-03-07T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-03-07-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "Twilight Racing - INDIVIDUAL ROUND 6 ENTRY - Term 1 2027",
     "eventDate": "2027-03-10T00:00:00Z",
     "clubName": "Tamworth Mountain Bikers",
@@ -414,6 +801,24 @@
     "category": ""
   },
   {
+    "eventName": "Twilight Racing Round 6 - Term 1 2027",
+    "eventDate": "2027-03-10T00:00:00Z",
+    "clubName": "Tamworth Mountain Bikers",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/twilight-racing-round-6-term-1-2027-03-10-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
+  },
+  {
+    "eventName": "Tour de Cure Signature Tour 2027",
+    "eventDate": "2027-03-11T00:00:00Z",
+    "clubName": "Tour de Cure",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/tour-de-cure-signature-tour-2027-03-11-1",
+    "source": "Buncheur",
+    "category": "Charity Ride"
+  },
+  {
     "eventName": "2026 Bathurst Track Carnival Ft. NSW 2026 Junior Country \u0026 Metro Track Championships",
     "eventDate": "2027-03-13T00:00:00Z",
     "clubName": "AusCycling (New South Wales)",
@@ -421,6 +826,42 @@
     "eventUrl": "https://entryboss.cc/races/31854",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "2026 Bathurst Track Carnival Ft. NSW 2026 Junior Country \u0026 Metro Track Championships",
+    "eventDate": "2027-03-13T00:00:00Z",
+    "clubName": "AusCycling (New South Wales)",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/2026-bathurst-track-carnival-ft-nsw-2026-junior-country-metro-track-championships-2027-03-13-1",
+    "source": "Buncheur",
+    "category": "Track Carnival"
+  },
+  {
+    "eventName": "Giro de Cassilis 2027",
+    "eventDate": "2027-03-13T00:00:00Z",
+    "clubName": "Giro de Cassilis",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/giro-de-cassilis-2027-03-13-1",
+    "source": "Buncheur",
+    "category": "Fondo"
+  },
+  {
+    "eventName": "Grafton to Inverell Cycle Classic 2027",
+    "eventDate": "2027-03-13T00:00:00Z",
+    "clubName": "Hertz ProVelo Super League",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/grafton-to-inverell-cycle-classic-2027-03-13-1",
+    "source": "Buncheur",
+    "category": "Road Race"
+  },
+  {
+    "eventName": "MAXXIS - AusCycling NSW/ACT Gravity Enduro - Round 2",
+    "eventDate": "2027-03-13T00:00:00Z",
+    "clubName": "North West Mountain Bikers",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/maxxis-auscycling-nsw-act-gravity-enduro-round-2-2027-03-13-1",
+    "source": "Buncheur",
+    "category": "Enduro MTB"
   },
   {
     "eventName": "Snowy Riverina 3x3 Cross Country MTB Series - SERIES ENTRY - ALL 3 ROUNDS",
@@ -468,6 +909,24 @@
     "category": ""
   },
   {
+    "eventName": "CCCC Criterium Race",
+    "eventDate": "2027-03-14T00:00:00Z",
+    "clubName": "Central Coast CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/cccc-criterium-race-2027-03-14-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-03-14T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-03-14-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "Twilight Racing - INDIVIDUAL ROUND 7 ENTRY - Term 1 2027",
     "eventDate": "2027-03-17T00:00:00Z",
     "clubName": "Tamworth Mountain Bikers",
@@ -475,6 +934,24 @@
     "eventUrl": "https://entryboss.cc/races/33405",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Twilight Racing Round 7 - Term 1 2027",
+    "eventDate": "2027-03-17T00:00:00Z",
+    "clubName": "Tamworth Mountain Bikers",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/twilight-racing-round-7-term-1-2027-03-17-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
+  },
+  {
+    "eventName": "Wollombi Gravel 2027",
+    "eventDate": "2027-03-20T00:00:00Z",
+    "clubName": "Graveleur",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/wollombi-gravel-2027-03-20-1",
+    "source": "Buncheur",
+    "category": "Fondo"
   },
   {
     "eventName": "CCCC Age Grade Club Championships",
@@ -486,6 +963,24 @@
     "category": ""
   },
   {
+    "eventName": "CCCC Age Grade Club Championships",
+    "eventDate": "2027-03-21T00:00:00Z",
+    "clubName": "Central Coast CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/cccc-age-grade-club-championships-2027-03-21-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-03-21T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-03-21-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "Twilight Racing - INDIVIDUAL ROUND 8 ENTRY - Term 1 2027",
     "eventDate": "2027-03-24T00:00:00Z",
     "clubName": "Tamworth Mountain Bikers",
@@ -493,6 +988,15 @@
     "eventUrl": "https://entryboss.cc/races/33406",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Twilight Racing Round 8 - Term 1 2027",
+    "eventDate": "2027-03-24T00:00:00Z",
+    "clubName": "Tamworth Mountain Bikers",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/twilight-racing-round-8-term-1-2027-03-24-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
   },
   {
     "eventName": "CCCC Graded Club Championships",
@@ -504,6 +1008,33 @@
     "category": ""
   },
   {
+    "eventName": "CCCC Graded Club Championships",
+    "eventDate": "2027-03-28T00:00:00Z",
+    "clubName": "Central Coast CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/cccc-graded-club-championships-2027-03-28-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-03-28T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-03-28-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium - Easter Monday",
+    "eventDate": "2027-03-29T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-easter-monday-2027-03-29-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "Twilight Racing - INDIVIDUAL ROUND 9 ENTRY - Term 1 2027",
     "eventDate": "2027-03-31T00:00:00Z",
     "clubName": "Tamworth Mountain Bikers",
@@ -511,6 +1042,15 @@
     "eventUrl": "https://entryboss.cc/races/33407",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Twilight Racing Round 9 - Term 1 2027",
+    "eventDate": "2027-03-31T00:00:00Z",
+    "clubName": "Tamworth Mountain Bikers",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/twilight-racing-round-9-term-1-2027-03-31-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
   },
   {
     "eventName": "Criterium Race",
@@ -522,6 +1062,51 @@
     "category": ""
   },
   {
+    "eventName": "Bobbin Head Cycle Classic 2027",
+    "eventDate": "2027-04-04T00:00:00Z",
+    "clubName": "Bobbin Head Cycle Classic",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/bobbin-head-cycle-classic-2027-04-04-1",
+    "source": "Buncheur",
+    "category": "Charity Ride"
+  },
+  {
+    "eventName": "CCCC Criterium Race",
+    "eventDate": "2027-04-04T00:00:00Z",
+    "clubName": "Central Coast CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/cccc-criterium-race-2027-04-04-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Ride for Country Kids 2027",
+    "eventDate": "2027-04-04T00:00:00Z",
+    "clubName": "Royal Far West",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/ride-for-country-kids-2027-04-04-1",
+    "source": "Buncheur",
+    "category": "Charity Ride"
+  },
+  {
+    "eventName": "The Willo MTB Marathon 2027",
+    "eventDate": "2027-04-04T00:00:00Z",
+    "clubName": "Rocky Trail Entertainment",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/the-willo-mtb-marathon-2027-04-04-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-04-04T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-04-04-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "Twilight Racing - INDIVIDUAL ROUND 10 ENTRY - Term 1 2027",
     "eventDate": "2027-04-07T00:00:00Z",
     "clubName": "Tamworth Mountain Bikers",
@@ -529,6 +1114,24 @@
     "eventUrl": "https://entryboss.cc/races/33408",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Twilight Racing Round 10 - Term 1 2027",
+    "eventDate": "2027-04-07T00:00:00Z",
+    "clubName": "Tamworth Mountain Bikers",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/twilight-racing-round-10-term-1-2027-04-07-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
+  },
+  {
+    "eventName": "Thredbo Gravity Series #3 - SRAM Supertrail Scramble",
+    "eventDate": "2027-04-10T00:00:00Z",
+    "clubName": "Thredbo",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/thredbo-gravity-series-3-sram-supertrail-scramble-2027-04-10-1",
+    "source": "Buncheur",
+    "category": "Downhill MTB"
   },
   {
     "eventName": "WSMTB XC - ROUND 1 - 2027",
@@ -540,6 +1143,78 @@
     "category": ""
   },
   {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-04-11T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-04-11-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "WSMTB XC - Round 1 - 2027",
+    "eventDate": "2027-04-11T00:00:00Z",
+    "clubName": "Western Sydney MTB Club",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/wsmtb-xc-round-1-2027-04-11-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
+  },
+  {
+    "eventName": "Go4Bathurst Cycling Festival 2027",
+    "eventDate": "2027-04-17T00:00:00Z",
+    "clubName": "Go4",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/go4bathurst-cycling-festival-2027-04-17-1",
+    "source": "Buncheur",
+    "category": "Road Race"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-04-18T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-04-18-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Thredbo Gravity Series #4 - Maxxis Chainless Champs",
+    "eventDate": "2027-04-24T00:00:00Z",
+    "clubName": "Thredbo",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/thredbo-gravity-series-4-maxxis-chainless-champs-2027-04-24-1",
+    "source": "Buncheur",
+    "category": "Downhill MTB"
+  },
+  {
+    "eventName": "Thunderbolts Adventure 2027",
+    "eventDate": "2027-04-24T00:00:00Z",
+    "clubName": "Graveleur",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/thunderbolts-adventure-2027-04-24-1",
+    "source": "Buncheur",
+    "category": "Fondo"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium - ANZAC Day Holiday",
+    "eventDate": "2027-04-26T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-anzac-day-holiday-2027-04-26-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Mudgee Classic 2027",
+    "eventDate": "2027-05-01T00:00:00Z",
+    "clubName": "Mudgee Classic",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/mudgee-classic-2027-05-01-1",
+    "source": "Buncheur",
+    "category": "Fondo"
+  },
+  {
     "eventName": "2027 AusCycling BMX State Series - ACT/NSW RD 1 Bathurst",
     "eventDate": "2027-05-02T00:00:00Z",
     "clubName": "AusCycling (New South Wales)",
@@ -547,6 +1222,69 @@
     "eventUrl": "https://entryboss.cc/races/33211",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "2027 AusCycling BMX State Series - ACT/NSW RD 1 Bathurst",
+    "eventDate": "2027-05-02T00:00:00Z",
+    "clubName": "AusCycling (New South Wales)",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-bmx-state-series-act-nsw-rd-1-bathurst-2027-05-02-1",
+    "source": "Buncheur",
+    "category": "BMX"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-05-02T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-05-02-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-05-09T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-05-09-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-05-16T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-05-16-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-05-23T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-05-23-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium (Enduro 2hrs)",
+    "eventDate": "2027-05-30T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-enduro-2hrs-2027-05-30-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-06-06T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-06-06-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "2027 AusCycling BMX State Series - ACT/NSW RD 2 Maitland",
@@ -558,6 +1296,15 @@
     "category": ""
   },
   {
+    "eventName": "2027 AusCycling BMX State Series - ACT/NSW RD 2 Maitland",
+    "eventDate": "2027-06-12T00:00:00Z",
+    "clubName": "AusCycling (New South Wales)",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-bmx-state-series-act-nsw-rd-2-maitland-2027-06-12-1",
+    "source": "Buncheur",
+    "category": "BMX"
+  },
+  {
     "eventName": "2027 AusCycling BMX State Series - ACT/NSW RD 3 Maitland",
     "eventDate": "2027-06-13T00:00:00Z",
     "clubName": "AusCycling (New South Wales)",
@@ -565,6 +1312,51 @@
     "eventUrl": "https://entryboss.cc/races/33189",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "2027 AusCycling BMX State Series - ACT/NSW RD 3 Maitland",
+    "eventDate": "2027-06-13T00:00:00Z",
+    "clubName": "AusCycling (New South Wales)",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-bmx-state-series-act-nsw-rd-3-maitland-2027-06-13-1",
+    "source": "Buncheur",
+    "category": "BMX"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-06-13T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-06-13-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium (Enduro 2hrs) - King's Birthday Holiday",
+    "eventDate": "2027-06-14T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-enduro-2hrs-kings-birthday-holiday-2027-06-14-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium (Enduro 2hrs)",
+    "eventDate": "2027-06-20T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-enduro-2hrs-2027-06-20-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-06-27T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-06-27-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "2027 AusCycling BMX State Series - ACT/NSW RD 4 Southlake",
@@ -576,6 +1368,60 @@
     "category": ""
   },
   {
+    "eventName": "2027 AusCycling BMX State Series - ACT/NSW RD 4 Southlake",
+    "eventDate": "2027-07-04T00:00:00Z",
+    "clubName": "AusCycling (New South Wales)",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-bmx-state-series-act-nsw-rd-4-southlake-2027-07-04-1",
+    "source": "Buncheur",
+    "category": "BMX"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-07-04T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-07-04-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium (Enduro 2hrs)",
+    "eventDate": "2027-07-11T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-enduro-2hrs-2027-07-11-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium (Enduro 2hrs)",
+    "eventDate": "2027-07-18T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-enduro-2hrs-2027-07-18-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-07-25T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-07-25-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium (Enduro 2hrs)",
+    "eventDate": "2027-08-01T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-enduro-2hrs-2027-08-01-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "2027 AusCycling BMX State Series - Round 5 Tamworth",
     "eventDate": "2027-08-08T00:00:00Z",
     "clubName": "AusCycling (New South Wales)",
@@ -585,6 +1431,78 @@
     "category": ""
   },
   {
+    "eventName": "2027 AusCycling BMX State Series - Round 5 Tamworth",
+    "eventDate": "2027-08-08T00:00:00Z",
+    "clubName": "AusCycling (New South Wales)",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-bmx-state-series-round-5-tamworth-2027-08-08-1",
+    "source": "Buncheur",
+    "category": "BMX"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium (Enduro 2hrs)",
+    "eventDate": "2027-08-08T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-enduro-2hrs-2027-08-08-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-08-15T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-08-15-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Club Championships",
+    "eventDate": "2027-08-22T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-club-championships-2027-08-22-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Clarkes Gambit 2027 - NSW/ACT State Gravel Championships",
+    "eventDate": "2027-08-28T00:00:00Z",
+    "clubName": "Graveleur",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/clarkes-gambit-2027-nsw-act-state-gravel-championships-2027-08-28-1",
+    "source": "Buncheur",
+    "category": "Fondo"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-08-29T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-08-29-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-09-05T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-09-05-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-09-12T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-09-12-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "2027 AusCycling BMX State Series - RD 6 Castle Hill",
     "eventDate": "2027-09-19T00:00:00Z",
     "clubName": "AusCycling (New South Wales)",
@@ -592,5 +1510,158 @@
     "eventUrl": "https://entryboss.cc/races/33214",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "2027 AusCycling BMX State Series - RD 6 Castle Hill",
+    "eventDate": "2027-09-19T00:00:00Z",
+    "clubName": "AusCycling (New South Wales)",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-bmx-state-series-rd-6-castle-hill-2027-09-19-1",
+    "source": "Buncheur",
+    "category": "BMX"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-09-19T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-09-19-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-09-26T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-09-26-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-10-03T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-10-03-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium - Labour Day",
+    "eventDate": "2027-10-04T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-labour-day-2027-10-04-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-10-10T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-10-10-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-10-17T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-10-17-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-10-24T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-10-24-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Marys Mayhem 2027",
+    "eventDate": "2027-10-30T00:00:00Z",
+    "clubName": "Graveleur",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/marys-mayhem-2027-10-30-1",
+    "source": "Buncheur",
+    "category": "Fondo"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-10-31T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-10-31-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-11-07T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-11-07-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium (Enduro 2hrs)",
+    "eventDate": "2027-11-14T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-enduro-2hrs-2027-11-14-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-11-21T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-11-21-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-11-28T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-11-28-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-12-05T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-12-05-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium",
+    "eventDate": "2027-12-12T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-2027-12-12-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Waratah Masters Graded Criterium (Enduro 2hrs)",
+    "eventDate": "2027-12-19T00:00:00Z",
+    "clubName": "Waratah Masters CC",
+    "state": "NSW",
+    "eventUrl": "https://www.buncheur.com/waratah-masters-graded-criterium-enduro-2hrs-2027-12-19-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   }
 ]
