@@ -1,14 +1,5 @@
 [
   {
-    "eventName": "2026 Rosebery Carnival",
-    "eventDate": "2026-12-19T00:00:00Z",
-    "clubName": "AusCycling (Tasmania)",
-    "state": "TAS",
-    "eventUrl": "https://entryboss.cc/races/32112",
-    "source": "EntryBoss",
-    "category": ""
-  },
-  {
     "eventName": "Monday Track",
     "eventDate": "2026-12-21T00:00:00Z",
     "clubName": "Hobart Wheelers Dirt Devils CC",
@@ -16,6 +7,15 @@
     "eventUrl": "https://entryboss.cc/races/32220",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Hobart Wheelers Monday Track",
+    "eventDate": "2026-12-21T00:00:00Z",
+    "clubName": "Hobart Wheelers Dirt Devils CC",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/hobart-wheelers-monday-track-2026-12-21-1",
+    "source": "Buncheur",
+    "category": "Training Session"
   },
   {
     "eventName": "Track Training Wednesday 23rd December 2026",
@@ -27,6 +27,15 @@
     "category": ""
   },
   {
+    "eventName": "Launceston City Track Training - Silverdome",
+    "eventDate": "2026-12-23T00:00:00Z",
+    "clubName": "Launceston City Cycling Club",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/launceston-city-track-training-silverdome-2026-12-23-1",
+    "source": "Buncheur",
+    "category": "Training Session"
+  },
+  {
     "eventName": "Track Training Thursday 24th December 2026",
     "eventDate": "2026-12-24T00:00:00Z",
     "clubName": "Launceston City Cycling Club",
@@ -34,6 +43,15 @@
     "eventUrl": "https://entryboss.cc/races/32972",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Launceston City Track Training - Silverdome",
+    "eventDate": "2026-12-24T00:00:00Z",
+    "clubName": "Launceston City Cycling Club",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/launceston-city-track-training-silverdome-2026-12-24-1",
+    "source": "Buncheur",
+    "category": "Training Session"
   },
   {
     "eventName": "Plates \u0026 Holders",
@@ -54,6 +72,15 @@
     "category": ""
   },
   {
+    "eventName": "Hobart Cycling Carnival 2026",
+    "eventDate": "2026-12-27T00:00:00Z",
+    "clubName": "Tas Carnivals",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/hobart-cycling-carnival-2026-12-27-1",
+    "source": "Buncheur",
+    "category": "Track Carnival"
+  },
+  {
     "eventName": "2026 Launceston Carnival",
     "eventDate": "2026-12-28T00:00:00Z",
     "clubName": "AusCycling (Tasmania)",
@@ -72,6 +99,15 @@
     "category": ""
   },
   {
+    "eventName": "Launceston Cycling Carnival 2026",
+    "eventDate": "2026-12-28T00:00:00Z",
+    "clubName": "Tas Carnivals",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/launceston-cycling-carnival-2026-12-28-1",
+    "source": "Buncheur",
+    "category": "Track Carnival"
+  },
+  {
     "eventName": "2026 Devonport Carnival",
     "eventDate": "2026-12-29T00:00:00Z",
     "clubName": "AusCycling (Tasmania)",
@@ -81,6 +117,15 @@
     "category": ""
   },
   {
+    "eventName": "Devonport Cycling Carnival 2026",
+    "eventDate": "2026-12-29T00:00:00Z",
+    "clubName": "Tas Carnivals",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/devonport-cycling-carnival-2026-12-29-1",
+    "source": "Buncheur",
+    "category": "Track Carnival"
+  },
+  {
     "eventName": "2026 Burnie Carnival",
     "eventDate": "2026-12-31T00:00:00Z",
     "clubName": "AusCycling (Tasmania)",
@@ -88,6 +133,15 @@
     "eventUrl": "https://entryboss.cc/races/32108",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Burnie Cycling Carnival 2026",
+    "eventDate": "2026-12-31T00:00:00Z",
+    "clubName": "Tas Carnivals",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/burnie-cycling-carnival-2026-12-31-1",
+    "source": "Buncheur",
+    "category": "Track Carnival"
   },
   {
     "eventName": "2027 LMBC Sprung Super D - Hollybank (Reverb-Juggernaut-Ginger Ridge) - Sat-09-Jan-2027",
@@ -108,6 +162,24 @@
     "category": ""
   },
   {
+    "eventName": "LMBC Sprung Super D 2027 - Hollybank",
+    "eventDate": "2027-01-09T00:00:00Z",
+    "clubName": "Launceston Mountain Bike Club",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/lmbc-sprung-super-d-2027-hollybank-2027-01-09-1",
+    "source": "Buncheur",
+    "category": "Enduro MTB"
+  },
+  {
+    "eventName": "MVDCC January 2027 Carnival (Including AusCycling Tasmania Under 13 Track State Titles)",
+    "eventDate": "2027-01-09T00:00:00Z",
+    "clubName": "Mersey Valley Devonport Cycling Club",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/mvdcc-january-2027-carnival-including-auscycling-tasmania-under-13-track-state-titles-2027-01-09-1",
+    "source": "Buncheur",
+    "category": "Track Carnival"
+  },
+  {
     "eventName": "Monday Track",
     "eventDate": "2027-01-11T00:00:00Z",
     "clubName": "Hobart Wheelers Dirt Devils CC",
@@ -115,6 +187,15 @@
     "eventUrl": "https://entryboss.cc/races/32221",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Hobart Wheelers Monday Track",
+    "eventDate": "2027-01-11T00:00:00Z",
+    "clubName": "Hobart Wheelers Dirt Devils CC",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/hobart-wheelers-monday-track-2027-01-11-1",
+    "source": "Buncheur",
+    "category": "Training Session"
   },
   {
     "eventName": "2027 St Helens Carnival",
@@ -126,6 +207,24 @@
     "category": ""
   },
   {
+    "eventName": "2027 St Helens Carnival",
+    "eventDate": "2027-01-16T00:00:00Z",
+    "clubName": "AusCycling (Tasmania)",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/2027-st-helens-carnival-2027-01-16-1",
+    "source": "Buncheur",
+    "category": "Track Carnival"
+  },
+  {
+    "eventName": "Tas Gravity Enduro 2026/27 - Round 2 - Wild Mersey",
+    "eventDate": "2027-01-16T00:00:00Z",
+    "clubName": "Tas Gravity Enduro Series",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/tas-gravity-enduro-2026-27-round-2-wild-mersey-2027-01-16-1",
+    "source": "Buncheur",
+    "category": "Enduro MTB"
+  },
+  {
     "eventName": "MMBC Twilight Kelcey Tier",
     "eventDate": "2027-01-21T00:00:00Z",
     "clubName": "Mersey Mountain Bike Club",
@@ -135,6 +234,15 @@
     "category": ""
   },
   {
+    "eventName": "MMBC Twilight - Kelcey Tier",
+    "eventDate": "2027-01-21T00:00:00Z",
+    "clubName": "Mersey Mountain Bike Club",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/mmbc-twilight-kelcey-tier-2027-01-21-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
+  },
+  {
     "eventName": "AusCycling TAS State Criterium Championships 2027",
     "eventDate": "2027-01-30T00:00:00Z",
     "clubName": "Launceston City Cycling Club",
@@ -142,6 +250,15 @@
     "eventUrl": "https://entryboss.cc/races/33313",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "2027 Tasmanian Criterium State Championships",
+    "eventDate": "2027-01-30T00:00:00Z",
+    "clubName": "Launceston City Cycling Club",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/2027-tasmanian-criterium-state-championships-2027-01-30-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "2027 AusCycling Tasmanian Track State Championships",
@@ -162,6 +279,15 @@
     "category": ""
   },
   {
+    "eventName": "Tolosa Twilight Crits 5",
+    "eventDate": "2027-02-03T00:00:00Z",
+    "clubName": "Hobart Wheelers Dirt Devils CC",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/tolosa-twilight-crits-5-2027-02-03-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "MMBC Twilight Kelcey Tier",
     "eventDate": "2027-02-04T00:00:00Z",
     "clubName": "Mersey Mountain Bike Club",
@@ -169,6 +295,24 @@
     "eventUrl": "https://entryboss.cc/races/33272",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "MMBC Twilight - Kelcey Tier",
+    "eventDate": "2027-02-04T00:00:00Z",
+    "clubName": "Mersey Mountain Bike Club",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/mmbc-twilight-kelcey-tier-2027-02-04-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
+  },
+  {
+    "eventName": "Tour of Tasmania 2027",
+    "eventDate": "2027-02-11T00:00:00Z",
+    "clubName": "Hertz ProVelo Super League",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/tour-of-tasmania-2027-02-11-1",
+    "source": "Buncheur",
+    "category": "Road Race"
   },
   {
     "eventName": "2027 AusCycling BMX State Series - Rd 1 Wynyard",
@@ -180,6 +324,15 @@
     "category": ""
   },
   {
+    "eventName": "2027 AusCycling BMX State Series TAS - Round 1 Wynyard",
+    "eventDate": "2027-02-13T00:00:00Z",
+    "clubName": "AusCycling (Tasmania)",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-bmx-state-series-tas-round-1-wynyard-2027-02-13-1",
+    "source": "Buncheur",
+    "category": "BMX"
+  },
+  {
     "eventName": "Tolosa Twilight Crits 6",
     "eventDate": "2027-02-17T00:00:00Z",
     "clubName": "Hobart Wheelers Dirt Devils CC",
@@ -187,6 +340,15 @@
     "eventUrl": "https://entryboss.cc/races/33314",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "Tolosa Twilight Crits 6",
+    "eventDate": "2027-02-17T00:00:00Z",
+    "clubName": "Hobart Wheelers Dirt Devils CC",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/tolosa-twilight-crits-6-2027-02-17-1",
+    "source": "Buncheur",
+    "category": "Criterium"
   },
   {
     "eventName": "MMBC Twilight Kelcey Tier",
@@ -198,6 +360,24 @@
     "category": ""
   },
   {
+    "eventName": "MMBC Twilight - Kelcey Tier",
+    "eventDate": "2027-02-18T00:00:00Z",
+    "clubName": "Mersey Mountain Bike Club",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/mmbc-twilight-kelcey-tier-2027-02-18-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
+  },
+  {
+    "eventName": "Tas Gravity Enduro 2026/27 - Round 3 - George Town",
+    "eventDate": "2027-02-20T00:00:00Z",
+    "clubName": "Tas Gravity Enduro Series",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/tas-gravity-enduro-2026-27-round-3-george-town-2027-02-20-1",
+    "source": "Buncheur",
+    "category": "Enduro MTB"
+  },
+  {
     "eventName": "2027 LMBC King and Queen of the Mountain - Upper Blessington to Ben Lomond Alpine Village - Sun-28-Feb-2027",
     "eventDate": "2027-02-28T00:00:00Z",
     "clubName": "Launceston Mountain Bike Club",
@@ -205,6 +385,15 @@
     "eventUrl": "https://entryboss.cc/races/33054",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "LMBC King and Queen of the Mountain 2027 - Ben Lomond",
+    "eventDate": "2027-02-28T00:00:00Z",
+    "clubName": "Launceston Mountain Bike Club",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/lmbc-king-and-queen-of-the-mountain-2027-ben-lomond-2027-02-28-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
   },
   {
     "eventName": "Tolosa Twilight Crits 7",
@@ -216,6 +405,15 @@
     "category": ""
   },
   {
+    "eventName": "Tolosa Twilight Crits 7",
+    "eventDate": "2027-03-03T00:00:00Z",
+    "clubName": "Hobart Wheelers Dirt Devils CC",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/tolosa-twilight-crits-7-2027-03-03-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
     "eventName": "MMBC Twilight Kelcey Tier",
     "eventDate": "2027-03-04T00:00:00Z",
     "clubName": "Mersey Mountain Bike Club",
@@ -223,6 +421,15 @@
     "eventUrl": "https://entryboss.cc/races/33274",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "MMBC Twilight - Kelcey Tier",
+    "eventDate": "2027-03-04T00:00:00Z",
+    "clubName": "Mersey Mountain Bike Club",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/mmbc-twilight-kelcey-tier-2027-03-04-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
   },
   {
     "eventName": "2027 AusCycling BMX State Series - Rd 2 Southern City",
@@ -234,6 +441,15 @@
     "category": ""
   },
   {
+    "eventName": "2027 AusCycling BMX State Series TAS - Round 2 Southern City",
+    "eventDate": "2027-03-13T00:00:00Z",
+    "clubName": "AusCycling (Tasmania)",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-bmx-state-series-tas-round-2-southern-city-2027-03-13-1",
+    "source": "Buncheur",
+    "category": "BMX"
+  },
+  {
     "eventName": "Tolosa Twilight Crits 8",
     "eventDate": "2027-03-17T00:00:00Z",
     "clubName": "Hobart Wheelers Dirt Devils CC",
@@ -241,6 +457,60 @@
     "eventUrl": "https://entryboss.cc/races/33316",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "2027 AusCycling DH National Championships",
+    "eventDate": "2027-03-17T00:00:00Z",
+    "clubName": "AusCycling",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-dh-national-championships-2027-03-17-1",
+    "source": "Buncheur",
+    "category": "Downhill MTB"
+  },
+  {
+    "eventName": "2027 AusCycling XCC National Championships",
+    "eventDate": "2027-03-17T00:00:00Z",
+    "clubName": "AusCycling",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-xcc-national-championships-2027-03-17-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
+  },
+  {
+    "eventName": "2027 AusCycling XCO National Championships",
+    "eventDate": "2027-03-17T00:00:00Z",
+    "clubName": "AusCycling",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-xco-national-championships-2027-03-17-1",
+    "source": "Buncheur",
+    "category": "Cross Country MTB"
+  },
+  {
+    "eventName": "Tolosa Twilight Crits 8",
+    "eventDate": "2027-03-17T00:00:00Z",
+    "clubName": "Hobart Wheelers Dirt Devils CC",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/tolosa-twilight-crits-8-2027-03-17-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "2027 AusCycling BMX Racing National Series - Round 3",
+    "eventDate": "2027-03-20T00:00:00Z",
+    "clubName": "AusCycling",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-bmx-racing-national-series-round-3-2027-03-20-1",
+    "source": "Buncheur",
+    "category": "BMX"
+  },
+  {
+    "eventName": "2027 AusCycling BMX Racing National Series - Round 4",
+    "eventDate": "2027-03-21T00:00:00Z",
+    "clubName": "AusCycling",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-bmx-racing-national-series-round-4-2027-03-21-1",
+    "source": "Buncheur",
+    "category": "BMX"
   },
   {
     "eventName": "2027 AusCycling BMX State Series - Rd 3 Launceston",
@@ -252,6 +522,24 @@
     "category": ""
   },
   {
+    "eventName": "2027 AusCycling BMX State Series TAS - Round 3 Launceston",
+    "eventDate": "2027-04-03T00:00:00Z",
+    "clubName": "AusCycling (Tasmania)",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-bmx-state-series-tas-round-3-launceston-2027-04-03-1",
+    "source": "Buncheur",
+    "category": "BMX"
+  },
+  {
+    "eventName": "Tas Gravity Enduro 2026/27 - Round 4 - Maydena",
+    "eventDate": "2027-04-03T00:00:00Z",
+    "clubName": "Tas Gravity Enduro Series",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/tas-gravity-enduro-2026-27-round-4-maydena-2027-04-03-1",
+    "source": "Buncheur",
+    "category": "Enduro MTB"
+  },
+  {
     "eventName": "2027 AusCycling BMX State Series - Rd 4 Southern City",
     "eventDate": "2027-05-22T00:00:00Z",
     "clubName": "AusCycling (Tasmania)",
@@ -259,6 +547,15 @@
     "eventUrl": "https://entryboss.cc/races/33237",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "2027 AusCycling BMX State Series TAS - Round 4 Southern City",
+    "eventDate": "2027-05-22T00:00:00Z",
+    "clubName": "AusCycling (Tasmania)",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-bmx-state-series-tas-round-4-southern-city-2027-05-22-1",
+    "source": "Buncheur",
+    "category": "BMX"
   },
   {
     "eventName": "2027 AusCycling BMX State Series - Rd 5 Launceston",
@@ -270,6 +567,15 @@
     "category": ""
   },
   {
+    "eventName": "2027 AusCycling BMX State Series TAS - Round 5 Launceston",
+    "eventDate": "2027-08-14T00:00:00Z",
+    "clubName": "AusCycling (Tasmania)",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-bmx-state-series-tas-round-5-launceston-2027-08-14-1",
+    "source": "Buncheur",
+    "category": "BMX"
+  },
+  {
     "eventName": "2027 AusCycling BMX State Series - Rd 6 Wynyard",
     "eventDate": "2027-09-18T00:00:00Z",
     "clubName": "AusCycling (Tasmania)",
@@ -277,5 +583,14 @@
     "eventUrl": "https://entryboss.cc/races/33240",
     "source": "EntryBoss",
     "category": ""
+  },
+  {
+    "eventName": "2027 AusCycling BMX State Series TAS - Round 6 Wynyard",
+    "eventDate": "2027-09-18T00:00:00Z",
+    "clubName": "AusCycling (Tasmania)",
+    "state": "TAS",
+    "eventUrl": "https://www.buncheur.com/2027-auscycling-bmx-state-series-tas-round-6-wynyard-2027-09-18-1",
+    "source": "Buncheur",
+    "category": "BMX"
   }
 ]
