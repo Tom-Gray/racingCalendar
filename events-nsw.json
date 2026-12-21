@@ -1,23 +1,5 @@
 [
   {
-    "eventName": "Collaborative Construction Solutions Pointscore Series - Race 3",
-    "eventDate": "2026-12-20T00:00:00Z",
-    "clubName": "Central Coast CC",
-    "state": "NSW",
-    "eventUrl": "https://entryboss.cc/races/31778",
-    "source": "EntryBoss",
-    "category": ""
-  },
-  {
-    "eventName": "PMCC/EIRE Series Race 5 Thrumster Crit",
-    "eventDate": "2026-12-20T00:00:00Z",
-    "clubName": "Port Macquarie CC",
-    "state": "NSW",
-    "eventUrl": "https://www.buncheur.com/port-macquarie-cc-pmcc-summer-twilight-crit-race-season--7-2-1-1-2-1",
-    "source": "Buncheur",
-    "category": "Criterium"
-  },
-  {
     "eventName": "Twilight Racing - SERIES ENTRY - Term 4 2022",
     "eventDate": "2026-12-23T00:00:00Z",
     "clubName": "Tamworth Mountain Bikers",
@@ -124,15 +106,6 @@
     "eventUrl": "https://entryboss.cc/races/9866",
     "source": "EntryBoss",
     "category": ""
-  },
-  {
-    "eventName": "MVCC Summer Crits - Race 11",
-    "eventDate": "2026-12-23T00:00:00Z",
-    "clubName": "Manning Valley CC",
-    "state": "NSW",
-    "eventUrl": "https://www.buncheur.com/manning-valley-cc-mvcc-summer-crits-race-11",
-    "source": "Buncheur",
-    "category": "Criterium"
   },
   {
     "eventName": "Twilight Racing - Christmas Pizza Round",
@@ -770,6 +743,15 @@
     "clubName": "Central Coast CC",
     "state": "NSW",
     "eventUrl": "https://entryboss.cc/races/31789",
+    "source": "EntryBoss",
+    "category": ""
+  },
+  {
+    "eventName": "WSMTB GRAVITY - ROUND 1 - 2027",
+    "eventDate": "2027-03-07T00:00:00Z",
+    "clubName": "Western Sydney MTB Club",
+    "state": "NSW",
+    "eventUrl": "https://entryboss.cc/races/33450",
     "source": "EntryBoss",
     "category": ""
   },
