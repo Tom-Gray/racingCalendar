@@ -1,59 +1,5 @@
 [
   {
-    "eventName": "CANCELED- CCW Summer Series GSR @ METEC",
-    "eventDate": "2026-12-22T00:00:00Z",
-    "clubName": "Eastern Cycling Club",
-    "state": "VIC",
-    "eventUrl": "https://entryboss.cc/races/31487",
-    "source": "EntryBoss",
-    "category": ""
-  },
-  {
-    "eventName": "Tuesday Night Track Racing - at DISC",
-    "eventDate": "2026-12-22T00:00:00Z",
-    "clubName": "Brunswick Cycling Club",
-    "state": "VIC",
-    "eventUrl": "https://entryboss.cc/races/32268",
-    "source": "EntryBoss",
-    "category": ""
-  },
-  {
-    "eventName": "CANCELLED - TRIVELO COACHING 2026 AusCycling Senior ITT State Championships - Victoria",
-    "eventDate": "2026-12-22T00:00:00Z",
-    "clubName": "AusCycling (Victoria)",
-    "state": "VIC",
-    "eventUrl": "https://entryboss.cc/races/32858",
-    "source": "EntryBoss",
-    "category": ""
-  },
-  {
-    "eventName": "2026 Victorian Senior ITT State Championships",
-    "eventDate": "2026-12-22T00:00:00Z",
-    "clubName": "AusCycling (Victoria)",
-    "state": "VIC",
-    "eventUrl": "https://www.buncheur.com/2026-victorian-senior-itt-state-championships-2026-12-22-1",
-    "source": "Buncheur",
-    "category": "Individual Time Trial"
-  },
-  {
-    "eventName": "Brunswick Tuesday Night Track Racing at DISC",
-    "eventDate": "2026-12-22T00:00:00Z",
-    "clubName": "Brunswick Cycling Club",
-    "state": "VIC",
-    "eventUrl": "https://www.buncheur.com/brunswick-tuesday-night-track-racing-at-disc-2026-12-22-1",
-    "source": "Buncheur",
-    "category": "Track Carnival"
-  },
-  {
-    "eventName": "Eastern Cycling Club Summer Series Criterium - METEC",
-    "eventDate": "2026-12-22T00:00:00Z",
-    "clubName": "Eastern Cycling Club",
-    "state": "VIC",
-    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-summer-series-criterium-metec-2026-12-22-1",
-    "source": "Buncheur",
-    "category": "Criterium"
-  },
-  {
     "eventName": "Criterium - Wednesday Graded scratch races @ The Loop",
     "eventDate": "2026-12-23T00:00:00Z",
     "clubName": "Eastern Cycling Club",
@@ -351,6 +297,15 @@
     "category": "Handicap"
   },
   {
+    "eventName": "Criterium - Graded scratch races @ Casey Fields",
+    "eventDate": "2027-01-16T00:00:00Z",
+    "clubName": "Eastern Cycling Club",
+    "state": "VIC",
+    "eventUrl": "https://entryboss.cc/races/33375",
+    "source": "EntryBoss",
+    "category": ""
+  },
+  {
     "eventName": "Avenel-Longwood Rd Out \u0026 Back Handicap",
     "eventDate": "2027-01-16T00:00:00Z",
     "clubName": "Seymour Broadford Cycling Club",
@@ -383,15 +338,6 @@
     "clubName": "Victorian Enduro Tour",
     "state": "VIC",
     "eventUrl": "https://entryboss.cc/races/33323",
-    "source": "EntryBoss",
-    "category": ""
-  },
-  {
-    "eventName": "Criterium - Graded scratch races @ METEC (SUNDAY)",
-    "eventDate": "2027-01-17T00:00:00Z",
-    "clubName": "Eastern Cycling Club",
-    "state": "VIC",
-    "eventUrl": "https://entryboss.cc/races/33375",
     "source": "EntryBoss",
     "category": ""
   },
