@@ -1,32 +1,5 @@
 [
   {
-    "eventName": "Criterium - Wednesday Graded scratch races @ The Loop",
-    "eventDate": "2026-12-23T00:00:00Z",
-    "clubName": "Eastern Cycling Club",
-    "state": "VIC",
-    "eventUrl": "https://entryboss.cc/races/31507",
-    "source": "EntryBoss",
-    "category": ""
-  },
-  {
-    "eventName": "Wednesday 23rd December Gates",
-    "eventDate": "2026-12-23T00:00:00Z",
-    "clubName": "Shepparton BMX Club",
-    "state": "VIC",
-    "eventUrl": "https://entryboss.cc/races/33431",
-    "source": "EntryBoss",
-    "category": ""
-  },
-  {
-    "eventName": "Eastern Cycling Club Wednesday Criterium - The Loop",
-    "eventDate": "2026-12-23T00:00:00Z",
-    "clubName": "Eastern Cycling Club",
-    "state": "VIC",
-    "eventUrl": "https://www.buncheur.com/eastern-cycling-club-wednesday-criterium-the-loop-2026-12-23-1",
-    "source": "Buncheur",
-    "category": "Criterium"
-  },
-  {
     "eventName": "2026 Shepparton Christmas Track Carnival ft 2027 U15 Points State Championships",
     "eventDate": "2026-12-27T00:00:00Z",
     "clubName": "AusCycling (Victoria)",
@@ -212,6 +185,15 @@
     "clubName": "BSX",
     "state": "VIC",
     "eventUrl": "https://entryboss.cc/races/33268",
+    "source": "EntryBoss",
+    "category": ""
+  },
+  {
+    "eventName": "Monday 11th Jan Gates",
+    "eventDate": "2027-01-11T00:00:00Z",
+    "clubName": "Shepparton BMX Club",
+    "state": "VIC",
+    "eventUrl": "https://entryboss.cc/races/33461",
     "source": "EntryBoss",
     "category": ""
   },
