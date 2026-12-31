@@ -36,15 +36,6 @@
     "category": ""
   },
   {
-    "eventName": "Closing soon",
-    "eventDate": "2027-01-03T00:00:00Z",
-    "clubName": "Vikings Cycling Club",
-    "state": "ACT",
-    "eventUrl": "https://entryboss.cc/races/31983",
-    "source": "EntryBoss",
-    "category": ""
-  },
-  {
     "eventName": "Narrabundah Open Track Carnival",
     "eventDate": "2027-01-03T00:00:00Z",
     "clubName": "Vikings Cycling Club",
@@ -54,7 +45,7 @@
     "category": ""
   },
   {
-    "eventName": "Weekend Track Training (Summer Times)w event listing",
+    "eventName": "Weekend Track Training (Summer Times)",
     "eventDate": "2027-01-03T00:00:00Z",
     "clubName": "Vikings Cycling Club",
     "state": "ACT",
@@ -243,6 +234,15 @@
     "category": ""
   },
   {
+    "eventName": "Track Kids Dinner Club",
+    "eventDate": "2027-01-04T00:00:00Z",
+    "clubName": "Vikings Cycling Club",
+    "state": "ACT",
+    "eventUrl": "https://entryboss.cc/races/33533",
+    "source": "EntryBoss",
+    "category": ""
+  },
+  {
     "eventName": "Season Number Order Form",
     "eventDate": "2027-01-04T00:00:00Z",
     "clubName": "Canberra Cycling Club",
@@ -277,6 +277,24 @@
     "eventUrl": "https://www.buncheur.com/vikings-supercrits-26-27-round-12-2027-01-07-1",
     "source": "Buncheur",
     "category": "Criterium"
+  },
+  {
+    "eventName": "Weekend Track Training",
+    "eventDate": "2027-01-10T00:00:00Z",
+    "clubName": "Vikings Cycling Club",
+    "state": "ACT",
+    "eventUrl": "https://entryboss.cc/races/33538",
+    "source": "EntryBoss",
+    "category": ""
+  },
+  {
+    "eventName": "Monday Night Track Racing Round 11",
+    "eventDate": "2027-01-11T00:00:00Z",
+    "clubName": "Vikings Cycling Club",
+    "state": "ACT",
+    "eventUrl": "https://entryboss.cc/races/33540",
+    "source": "EntryBoss",
+    "category": ""
   },
   {
     "eventName": "TREK | CCC Summer Crits Round 11",
@@ -319,18 +337,27 @@
     "eventDate": "2027-01-14T00:00:00Z",
     "clubName": "Vikings Cycling Club",
     "state": "ACT",
-    "eventUrl": "https://entryboss.cc/races/33377",
+    "eventUrl": "https://www.buncheur.com/vikings-supercrits-26-27-round-13-2027-01-14-1",
+    "source": "Buncheur",
+    "category": "Criterium"
+  },
+  {
+    "eventName": "Weekend Track Training",
+    "eventDate": "2027-01-17T00:00:00Z",
+    "clubName": "Vikings Cycling Club",
+    "state": "ACT",
+    "eventUrl": "https://entryboss.cc/races/33539",
     "source": "EntryBoss",
     "category": ""
   },
   {
-    "eventName": "Vikings SuperCrits 26/27 - Round 13",
-    "eventDate": "2027-01-14T00:00:00Z",
+    "eventName": "Monday Night Track Racing Round 12",
+    "eventDate": "2027-01-18T00:00:00Z",
     "clubName": "Vikings Cycling Club",
     "state": "ACT",
-    "eventUrl": "https://www.buncheur.com/vikings-supercrits-26-27-round-13-2027-01-14-1",
-    "source": "Buncheur",
-    "category": "Criterium"
+    "eventUrl": "https://entryboss.cc/races/33541",
+    "source": "EntryBoss",
+    "category": ""
   },
   {
     "eventName": "Weekly Junior Crit Dev",
@@ -466,6 +493,33 @@
     "eventUrl": "https://www.buncheur.com/vikings-supercrits-26-27-round-15-2027-01-28-1",
     "source": "Buncheur",
     "category": "Criterium"
+  },
+  {
+    "eventName": "Weekend Track Training",
+    "eventDate": "2027-01-31T00:00:00Z",
+    "clubName": "Vikings Cycling Club",
+    "state": "ACT",
+    "eventUrl": "https://entryboss.cc/races/33543",
+    "source": "EntryBoss",
+    "category": ""
+  },
+  {
+    "eventName": "Vikings SuperCrits 26/27 - Round 13",
+    "eventDate": "2027-02-01T00:00:00Z",
+    "clubName": "Vikings Cycling Club",
+    "state": "ACT",
+    "eventUrl": "https://entryboss.cc/races/33377",
+    "source": "EntryBoss",
+    "category": ""
+  },
+  {
+    "eventName": "Monday Night Track Racing Round 13",
+    "eventDate": "2027-02-01T00:00:00Z",
+    "clubName": "Vikings Cycling Club",
+    "state": "ACT",
+    "eventUrl": "https://entryboss.cc/races/33542",
+    "source": "EntryBoss",
+    "category": ""
   },
   {
     "eventName": "TREK | CCC Summer Crits Round 14",
